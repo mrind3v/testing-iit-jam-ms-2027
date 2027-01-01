@@ -246,24 +246,34 @@ export function buildMockConfig(
   }
 
   if (preset === 'FULL_60') {
-    const selected = pickByFormat(problems, { MCQ: 30, MSQ: 10, NAT: 20 });
+    const isCompact = problems.length < 60;
+    const selected = isCompact
+      ? pickByFormat(problems, { MCQ: 8, MSQ: 6, NAT: 10 })
+      : pickByFormat(problems, { MCQ: 30, MSQ: 10, NAT: 20 });
     return {
       preset,
-      durationMin: durationOverrideMin ?? 120,
+      durationMin: durationOverrideMin ?? (isCompact ? 45 : 120),
       negativeMarking,
       questionIds: selected.map((q) => q.id),
-      title: 'Full JAM-Style Sprint (60 Qs · 30 MCQ / 10 MSQ / 20 NAT)',
+      title: isCompact
+        ? `Half-Set Exam Sprint (${selected.length} Qs · Mixed Formats)`
+        : 'Full JAM-Style Sprint (60 Qs · 30 MCQ / 10 MSQ / 20 NAT)',
     };
   }
 
   if (preset === 'QUICK_30') {
-    const selected = pickByFormat(problems, { MCQ: 12, MSQ: 8, NAT: 10 });
+    const isCompact = problems.length < 60;
+    const selected = isCompact
+      ? pickByFormat(problems, { MCQ: 5, MSQ: 5, NAT: 6 })
+      : pickByFormat(problems, { MCQ: 12, MSQ: 8, NAT: 10 });
     return {
       preset,
-      durationMin: durationOverrideMin ?? 60,
+      durationMin: durationOverrideMin ?? (isCompact ? 30 : 60),
       negativeMarking,
       questionIds: selected.map((q) => q.id),
-      title: 'Quick Timed Drill (30 Qs · Mixed Formats)',
+      title: isCompact
+        ? `Quick Mixed Drill (${selected.length} Qs · Mixed Formats)`
+        : 'Quick Timed Drill (30 Qs · Mixed Formats)',
     };
   }
 

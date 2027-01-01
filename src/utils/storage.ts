@@ -1,7 +1,7 @@
 import type { MistakeEntry, MockSession, PersistedState } from '../types/trainer';
 
-const STORAGE_KEY = 'jam-ms-2027-testing-trainer-v1';
-const ACTIVE_MOCK_STORAGE_KEY = 'jam-ms-2027-testing-active-mock-v1';
+const STORAGE_KEY = 'jam-ms-2027-testing-trainer-v2';
+const ACTIVE_MOCK_STORAGE_KEY = 'jam-ms-2027-testing-active-mock-v2';
 
 export function getDefaultState(defaultUnitId: string): PersistedState {
   const prefersDark =

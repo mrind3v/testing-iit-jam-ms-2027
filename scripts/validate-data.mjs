@@ -15,8 +15,8 @@ function fail(msg) {
 }
 
 // 1. Structural assertions
-if (!Array.isArray(data.problems) || data.problems.length !== 96) {
-  fail(`Expected 96 problems, got ${data.problems?.length}`);
+if (!Array.isArray(data.problems) || data.problems.length !== 48) {
+  fail(`Expected 48 problems, got ${data.problems?.length}`);
 }
 if (!Array.isArray(data.patterns) || data.patterns.length !== 18) {
   fail(`Expected 18 patterns, got ${data.patterns?.length}`);
@@ -151,28 +151,27 @@ for (let i = 0; i < data.problems.length; i += 1) {
   katexChecks += 1;
 }
 
-if (fmtCount.MCQ !== 28 || fmtCount.MSQ !== 21 || fmtCount.NAT !== 47) {
+if (fmtCount.MCQ !== 15 || fmtCount.MSQ !== 13 || fmtCount.NAT !== 20) {
   fail(`Unexpected format mix: ${JSON.stringify(fmtCount)}`);
 }
-if (marksCount[1] !== 19 || marksCount[2] !== 77) {
+if (marksCount[1] !== 8 || marksCount[2] !== 40) {
   fail(`Unexpected marks split: ${JSON.stringify(marksCount)}`);
 }
-if (mcqLetters.A !== 8 || mcqLetters.B !== 7 || mcqLetters.C !== 7 || mcqLetters.D !== 6) {
+if (mcqLetters.A !== 4 || mcqLetters.B !== 4 || mcqLetters.C !== 4 || mcqLetters.D !== 3) {
   fail(`Unexpected MCQ key distribution: ${JSON.stringify(mcqLetters)}`);
 }
 for (const pat of data.patterns) {
-  if ((patternCounts.get(pat.id) || 0) < 5) {
-    fail(`Pattern ${pat.id} has ${patternCounts.get(pat.id) || 0} questions (expected >= 5)`);
+  if ((patternCounts.get(pat.id) || 0) < 2) {
+    fail(`Pattern ${pat.id} has ${patternCounts.get(pat.id) || 0} questions (expected >= 2)`);
   }
 }
 
-// Verify tables & lists stayed intact in statement fields
-const q10 = data.problems.find((q) => q.number === 10);
-const q39 = data.problems.find((q) => q.number === 39);
-if (!q10?.statement.includes('| $X = x$ |') || !q39?.statement.includes('| $x$ |')) {
-  fail('Discrete PMF pipe table missing in Q10 or Q39 statement');
+// Verify discrete PMF table & bullet lists stayed intact in statement fields
+const q19 = data.problems.find((q) => q.number === 19);
+if (!q19?.statement.includes('| $x$ |')) {
+  fail('Discrete PMF pipe table missing in Q19 statement');
 }
-for (const n of [5, 9, 44, 46]) {
+for (const n of [6, 22, 23]) {
   const q = data.problems.find((item) => item.number === n);
   if (!q?.statement.includes('\n- ')) {
     fail(`Bullet list missing in Q${n} statement`);

@@ -5,38 +5,38 @@
   "shortTitle": "Testing of Hypotheses",
   "exam": "IIT JAM MS 2027",
   "syllabusSections": "Section 10",
-  "description": "96 strictly JAM MS 2027-aligned PYQ-style problems synthesized from official syllabus Section 10, personal v2 short notes, 2005–2025 PYQs, and practice logs.",
+  "description": "48 high-yield, strictly JAM MS 2027-aligned PYQ-style problems covering 100% of patterns P01–P18 (Section 10, personal v2 short notes, 2005–2025 PYQs, and practice logs).",
   "sourceFile": "Testing_of_Hypotheses_JAM_MS_2027_Problem_Set.md",
   "modules": [
     {
       "id": "A",
       "title": "Foundations, Errors, Power Function & Minimum Sample Size",
       "patternRange": "P01–P04",
-      "questionRange": "Q1–Q22"
+      "questionRange": "Q1–Q11"
     },
     {
       "id": "B",
       "title": "Neyman–Pearson Lemma: General, Different-Family, Greedy & Discrete Randomized",
       "patternRange": "P05–P09",
-      "questionRange": "Q23–Q49"
+      "questionRange": "Q12–Q25"
     },
     {
       "id": "C",
       "title": "Uniformly Most Powerful (UMP) Tests",
       "patternRange": "P10–P12",
-      "questionRange": "Q50–Q65"
+      "questionRange": "Q26–Q33"
     },
     {
       "id": "D",
       "title": "Likelihood Ratio Tests (LRT) for Univariate Normal Parameters",
       "patternRange": "P13–P16",
-      "questionRange": "Q66–Q85"
+      "questionRange": "Q34–Q42"
     },
     {
       "id": "E",
       "title": "$p$-Values: Normal, Exponential-Family, MP & Discrete",
       "patternRange": "P17–P18",
-      "questionRange": "Q86–Q96"
+      "questionRange": "Q43–Q48"
     }
   ],
   "patterns": [
@@ -322,51 +322,6 @@
       "label": "Q3",
       "module": "A",
       "patternId": "P01",
-      "format": "MCQ",
-      "difficulty": "Core",
-      "marks": 1,
-      "targetTimeMin": 1,
-      "isHybridTwist": false,
-      "syllabusTag": "JAM MS 2027 · Sec. 10",
-      "statement": "Let $X$ be a single observation from $U(\\theta, \\theta + 2)$, where $\\theta \\in \\mathbb{R}$. To test $H_0: \\theta = 1$ against $H_1: \\theta = 3$, consider the critical region $W = \\{x \\in \\mathbb{R} : x > 3\\}$. Then the size and the power of this test are, respectively:",
-      "options": [
-        {
-          "id": "A",
-          "text": "$\\text{size} = 0$ and $\\text{power} = 1$"
-        },
-        {
-          "id": "B",
-          "text": "$\\text{size} = 1/2$ and $\\text{power} = 1$"
-        },
-        {
-          "id": "C",
-          "text": "$\\text{size} = 0$ and $\\text{power} = 1/2$"
-        },
-        {
-          "id": "D",
-          "text": "$\\text{size} = 1$ and $\\text{power} = 0$"
-        }
-      ],
-      "answer": {
-        "kind": "MCQ",
-        "correct": "A"
-      },
-      "solutionSteps": [
-        "Under $H_0$ ($\\theta=1$), $X \\sim U(1,3)$, so $P(X > 3) = 0$.",
-        "Under $H_1$ ($\\theta=3$), $X \\sim U(3,5)$, so $P(X > 3) = 1$.",
-        "Thus size $=0$ and power $=1$."
-      ],
-      "commonMistake": "Confusing the power $P(W\\mid H_1)$ with the Type-II error $P(W^c\\mid H_1) = 0$.",
-      "spotItFast": "“Simple null?”, “size vs level”, “test is biased”, indicator $\\phi(\\mathbf{x})$, geometric volume. Shortcut: Simple iff NO unknown parameter left in distribution; $\\mathrm{size}=\\sup_{\\theta\\in\\Omega_0}\\beta(\\theta)\\le\\alpha$; unbiased iff $\\beta(\\theta)\\le\\alpha\\;\\forall\\theta\\in\\Omega_0$ & $\\beta(\\theta)\\ge\\alpha\\;\\forall\\theta\\in\\Omega_1$.",
-      "trapNote": "Calling $H_0:\\mu=5$ simple when $\\sigma^2$ is unknown; assuming one-sided $Z$-test is unbiased for two-sided $H_1:\\theta\\ne 0$."
-    },
-    {
-      "id": "testing-of-hypotheses-2027:Q4",
-      "unitId": "testing-of-hypotheses-2027",
-      "number": 4,
-      "label": "Q4",
-      "module": "A",
-      "patternId": "P01",
       "format": "MSQ",
       "difficulty": "Exam-Standard",
       "marks": 2,
@@ -410,54 +365,10 @@
       "trapNote": "Calling $H_0:\\mu=5$ simple when $\\sigma^2$ is unknown; assuming one-sided $Z$-test is unbiased for two-sided $H_1:\\theta\\ne 0$."
     },
     {
-      "id": "testing-of-hypotheses-2027:Q5",
+      "id": "testing-of-hypotheses-2027:Q4",
       "unitId": "testing-of-hypotheses-2027",
-      "number": 5,
-      "label": "Q5",
-      "module": "A",
-      "patternId": "P01",
-      "format": "MCQ",
-      "difficulty": "Trap-Heavy",
-      "marks": 2,
-      "targetTimeMin": 1.5,
-      "isHybridTwist": true,
-      "syllabusTag": "JAM MS 2027 · Sec. 10",
-      "statement": "A test with power function $\\beta(\\theta)$ is used to test a composite null $H_0: \\theta \\in \\Omega_0$ against $H_1: \\theta \\in \\Omega_1$ at level $\\alpha = 0.05$. Consider the two statements:\n- **(I)** If $\\beta(\\theta) = 0.05$ for some $\\theta \\in \\Omega_0$ and $\\beta(\\theta) \\ge 0.05$ for all $\\theta \\in \\Omega_1$, then the test is guaranteed to be unbiased of level $0.05$.\n- **(II)** If $\\beta(\\theta) \\le 0.05$ for all $\\theta \\in \\Omega_0$ and $\\beta(\\theta) \\ge 0.05$ for all $\\theta \\in \\Omega_1$, then the test is unbiased of level $0.05$.\n\nWhich one of the following is correct?",
-      "options": [
-        {
-          "id": "A",
-          "text": "Only (I) is true"
-        },
-        {
-          "id": "B",
-          "text": "Only (II) is true"
-        },
-        {
-          "id": "C",
-          "text": "Both (I) and (II) are true"
-        },
-        {
-          "id": "D",
-          "text": "Neither (I) nor (II) is true"
-        }
-      ],
-      "answer": {
-        "kind": "MCQ",
-        "correct": "B"
-      },
-      "solutionSteps": [
-        "Unbiasedness at level $\\alpha=0.05$ requires $\\beta(\\theta) \\le 0.05$ for **every** $\\theta \\in \\Omega_0$ and $\\beta(\\theta) \\ge 0.05$ for **every** $\\theta \\in \\Omega_1$ (II true).",
-        "Checking $\\beta(\\theta) = 0.05$ at just *some* $\\theta \\in \\Omega_0$ allows $\\beta(\\theta) > 0.05$ elsewhere in $\\Omega_0$ (I false)."
-      ],
-      "commonMistake": "Checking the Type-I error cap at only one point of a composite null $\\Omega_0$.",
-      "spotItFast": "“Simple null?”, “size vs level”, “test is biased”, indicator $\\phi(\\mathbf{x})$, geometric volume. Shortcut: Simple iff NO unknown parameter left in distribution; $\\mathrm{size}=\\sup_{\\theta\\in\\Omega_0}\\beta(\\theta)\\le\\alpha$; unbiased iff $\\beta(\\theta)\\le\\alpha\\;\\forall\\theta\\in\\Omega_0$ & $\\beta(\\theta)\\ge\\alpha\\;\\forall\\theta\\in\\Omega_1$.",
-      "trapNote": "Calling $H_0:\\mu=5$ simple when $\\sigma^2$ is unknown; assuming one-sided $Z$-test is unbiased for two-sided $H_1:\\theta\\ne 0$."
-    },
-    {
-      "id": "testing-of-hypotheses-2027:Q6",
-      "unitId": "testing-of-hypotheses-2027",
-      "number": 6,
-      "label": "Q6",
+      "number": 4,
+      "label": "Q4",
       "module": "A",
       "patternId": "P02",
       "format": "NAT",
@@ -488,43 +399,10 @@
       "trapNote": "Swapped Bernoulli $P(X=0)=\\theta$; forgetting complement $1-P(\\text{small sum})$ in Poisson; mixing rate $\\lambda e^{-\\lambda x}$ vs mean $\\frac{1}{\\beta}e^{-x/\\beta}$."
     },
     {
-      "id": "testing-of-hypotheses-2027:Q7",
+      "id": "testing-of-hypotheses-2027:Q5",
       "unitId": "testing-of-hypotheses-2027",
-      "number": 7,
-      "label": "Q7",
-      "module": "A",
-      "patternId": "P02",
-      "format": "NAT",
-      "difficulty": "Exam-Standard",
-      "marks": 2,
-      "targetTimeMin": 1.5,
-      "isHybridTwist": true,
-      "syllabusTag": "JAM MS 2027 · Sec. 10",
-      "statement": "Let $X$ be a single observation from $U(\\theta, \\theta^2)$, where $\\theta \\in \\{2, 3\\}$. To test $H_0: \\theta = 2$ against $H_1: \\theta = 3$, a test rejects $H_0$ iff $X > 3.5$. Let $\\alpha$ and $\\gamma$ be the probabilities of Type-I and Type-II errors, respectively. Then $\\alpha + \\gamma$ equals _______. *(Round to 3 decimal places.)*",
-      "options": [],
-      "answer": {
-        "kind": "NAT",
-        "value": 0.333,
-        "tol": 0.002,
-        "min": 0.331,
-        "max": 0.335,
-        "display": "0.333",
-        "isExact": false
-      },
-      "solutionSteps": [
-        "Under $H_0$ ($\\theta=2$), $X \\sim U(2,4)$, so $\\alpha = \\frac{4 - 3.5}{2} = 0.25$.",
-        "Under $H_1$ ($\\theta=3$), $X \\sim U(3,9)$, so $\\gamma = \\frac{3.5 - 3}{6} = \\frac{1}{12} \\approx 0.0833$.",
-        "Sum $= \\frac{1}{4} + \\frac{1}{12} = \\frac{1}{3} \\approx 0.333$."
-      ],
-      "commonMistake": "Dividing by $2$ instead of $6$ for the length of $U(3,9)$.",
-      "spotItFast": "Explicit CR given ($X_{(n)}>c$, $\\sum X_i\\ge k$, table), asks $\\alpha+\\gamma$ or $\\beta_1+\\beta_2$. Shortcut: $\\alpha=P(\\mathbf{X}\\in W\\mid\\theta_0)$, $\\gamma=P(\\mathbf{X}\\in W^c\\mid\\theta_1)$, $\\mathrm{power}=1-\\gamma$. For max: $P(X_{(n)}\\le c)=[P(X\\le c)]^n$. Poi additive: $\\sum X_i\\sim\\mathrm{Poi}(n\\lambda)$.",
-      "trapNote": "Swapped Bernoulli $P(X=0)=\\theta$; forgetting complement $1-P(\\text{small sum})$ in Poisson; mixing rate $\\lambda e^{-\\lambda x}$ vs mean $\\frac{1}{\\beta}e^{-x/\\beta}$."
-    },
-    {
-      "id": "testing-of-hypotheses-2027:Q8",
-      "unitId": "testing-of-hypotheses-2027",
-      "number": 8,
-      "label": "Q8",
+      "number": 5,
+      "label": "Q5",
       "module": "A",
       "patternId": "P02",
       "format": "NAT",
@@ -555,10 +433,10 @@
       "trapNote": "Swapped Bernoulli $P(X=0)=\\theta$; forgetting complement $1-P(\\text{small sum})$ in Poisson; mixing rate $\\lambda e^{-\\lambda x}$ vs mean $\\frac{1}{\\beta}e^{-x/\\beta}$."
     },
     {
-      "id": "testing-of-hypotheses-2027:Q9",
+      "id": "testing-of-hypotheses-2027:Q6",
       "unitId": "testing-of-hypotheses-2027",
-      "number": 9,
-      "label": "Q9",
+      "number": 6,
+      "label": "Q6",
       "module": "A",
       "patternId": "P02",
       "format": "NAT",
@@ -588,86 +466,10 @@
       "trapNote": "Swapped Bernoulli $P(X=0)=\\theta$; forgetting complement $1-P(\\text{small sum})$ in Poisson; mixing rate $\\lambda e^{-\\lambda x}$ vs mean $\\frac{1}{\\beta}e^{-x/\\beta}$."
     },
     {
-      "id": "testing-of-hypotheses-2027:Q10",
+      "id": "testing-of-hypotheses-2027:Q7",
       "unitId": "testing-of-hypotheses-2027",
-      "number": 10,
-      "label": "Q10",
-      "module": "A",
-      "patternId": "P02",
-      "format": "MCQ",
-      "difficulty": "Core",
-      "marks": 1,
-      "targetTimeMin": 1,
-      "isHybridTwist": false,
-      "syllabusTag": "JAM MS 2027 · Sec. 10",
-      "statement": "A discrete random variable $X \\in \\{0, 1, 2, 3\\}$ has PMF $f_0(x)$ under $H_0$ and $f_1(x)$ under $H_1$ given below:\n\n| $X = x$ | $0$ | $1$ | $2$ | $3$ |\n| :--- | :---: | :---: | :---: | :---: |\n| $f_0(x)$ | $0.30$ | $0.30$ | $0.25$ | $0.15$ |\n| $f_1(x)$ | $0.10$ | $0.20$ | $0.30$ | $0.40$ |\n\nFor testing $H_0$ against $H_1$, a test rejects $H_0$ iff $X \\ge 2$. Then the size $\\alpha$ and the power $\\beta$ of this test are:",
-      "options": [
-        {
-          "id": "A",
-          "text": "$\\alpha = 0.60,\\; \\beta = 0.30$"
-        },
-        {
-          "id": "B",
-          "text": "$\\alpha = 0.40,\\; \\beta = 0.30$"
-        },
-        {
-          "id": "C",
-          "text": "$\\alpha = 0.40,\\; \\beta = 0.70$"
-        },
-        {
-          "id": "D",
-          "text": "$\\alpha = 0.60,\\; \\beta = 0.70$"
-        }
-      ],
-      "answer": {
-        "kind": "MCQ",
-        "correct": "C"
-      },
-      "solutionSteps": [
-        "Reject iff $X \\in \\{2,3\\}$, so $\\alpha = f_0(2) + f_0(3) = 0.25 + 0.15 = 0.40$ and $\\beta = f_1(2) + f_1(3) = 0.30 + 0.40 = 0.70$."
-      ],
-      "commonMistake": "Dropping the boundary point $x=2$ from the inclusive CR $X \\ge 2$.",
-      "spotItFast": "Explicit CR given ($X_{(n)}>c$, $\\sum X_i\\ge k$, table), asks $\\alpha+\\gamma$ or $\\beta_1+\\beta_2$. Shortcut: $\\alpha=P(\\mathbf{X}\\in W\\mid\\theta_0)$, $\\gamma=P(\\mathbf{X}\\in W^c\\mid\\theta_1)$, $\\mathrm{power}=1-\\gamma$. For max: $P(X_{(n)}\\le c)=[P(X\\le c)]^n$. Poi additive: $\\sum X_i\\sim\\mathrm{Poi}(n\\lambda)$.",
-      "trapNote": "Swapped Bernoulli $P(X=0)=\\theta$; forgetting complement $1-P(\\text{small sum})$ in Poisson; mixing rate $\\lambda e^{-\\lambda x}$ vs mean $\\frac{1}{\\beta}e^{-x/\\beta}$."
-    },
-    {
-      "id": "testing-of-hypotheses-2027:Q11",
-      "unitId": "testing-of-hypotheses-2027",
-      "number": 11,
-      "label": "Q11",
-      "module": "A",
-      "patternId": "P02",
-      "format": "NAT",
-      "difficulty": "Exam-Standard",
-      "marks": 2,
-      "targetTimeMin": 1.5,
-      "isHybridTwist": true,
-      "syllabusTag": "JAM MS 2027 · Sec. 10",
-      "statement": "Let $X$ be a single observation from an Exponential distribution with **mean** $\\beta$ (PDF $f(x;\\beta) = \\frac{1}{\\beta}e^{-x/\\beta}$, $x > 0$), where $\\beta \\in \\{1, 3\\}$. For testing $H_0: \\beta = 1$ against $H_1: \\beta = 3$, the test rejects $H_0$ iff $X \\ge 2$. Find the sum of the size and the power of this test. *(Round to 2 decimal places. Use $e^{-2} \\approx 0.1353$ and $e^{-2/3} \\approx 0.5134$.)*",
-      "options": [],
-      "answer": {
-        "kind": "NAT",
-        "value": 0.65,
-        "tol": 0.01,
-        "min": 0.64,
-        "max": 0.66,
-        "display": "0.65",
-        "isExact": false
-      },
-      "solutionSteps": [
-        "In **mean** form, $P(X \\ge 2 \\mid \\beta) = e^{-2/\\beta}$.",
-        "Size $= e^{-2} \\approx 0.1353$; Power $= e^{-2/3} \\approx 0.5134$.",
-        "Sum $\\approx 0.6487 \\approx 0.65$."
-      ],
-      "commonMistake": "Using rate-form $e^{-2\\beta}$ instead of mean-form $e^{-2/\\beta}$!",
-      "spotItFast": "Explicit CR given ($X_{(n)}>c$, $\\sum X_i\\ge k$, table), asks $\\alpha+\\gamma$ or $\\beta_1+\\beta_2$. Shortcut: $\\alpha=P(\\mathbf{X}\\in W\\mid\\theta_0)$, $\\gamma=P(\\mathbf{X}\\in W^c\\mid\\theta_1)$, $\\mathrm{power}=1-\\gamma$. For max: $P(X_{(n)}\\le c)=[P(X\\le c)]^n$. Poi additive: $\\sum X_i\\sim\\mathrm{Poi}(n\\lambda)$.",
-      "trapNote": "Swapped Bernoulli $P(X=0)=\\theta$; forgetting complement $1-P(\\text{small sum})$ in Poisson; mixing rate $\\lambda e^{-\\lambda x}$ vs mean $\\frac{1}{\\beta}e^{-x/\\beta}$."
-    },
-    {
-      "id": "testing-of-hypotheses-2027:Q12",
-      "unitId": "testing-of-hypotheses-2027",
-      "number": 12,
-      "label": "Q12",
+      "number": 7,
+      "label": "Q7",
       "module": "A",
       "patternId": "P03",
       "format": "MSQ",
@@ -712,43 +514,10 @@
       "trapNote": "Assuming size is always at the unique boundary point; asserting $\\lim_{\\theta\\to 0^+}\\beta(\\theta)=1$ when $\\beta=0$ near $0$; ignoring interior peaks."
     },
     {
-      "id": "testing-of-hypotheses-2027:Q13",
+      "id": "testing-of-hypotheses-2027:Q8",
       "unitId": "testing-of-hypotheses-2027",
-      "number": 13,
-      "label": "Q13",
-      "module": "A",
-      "patternId": "P03",
-      "format": "NAT",
-      "difficulty": "Exam-Standard",
-      "marks": 2,
-      "targetTimeMin": 1.5,
-      "isHybridTwist": false,
-      "syllabusTag": "JAM MS 2027 · Sec. 10",
-      "statement": "Let $X_1, X_2, X_3$ be a random sample from the shifted exponential PDF $f(x;\\theta) = e^{-(x-\\theta)}$ for $x > \\theta$ (and $0$ otherwise), where $\\theta \\in \\mathbb{R}$ is unknown. To test $H_0: \\theta \\le 1$ against $H_1: \\theta > 1$, a test rejects $H_0$ iff $\\min\\{X_1, X_2, X_3\\} > 1.5$. Find the size of this test. *(Round to 3 decimal places. Use $e^{-1.5} \\approx 0.2231$.)*",
-      "options": [],
-      "answer": {
-        "kind": "NAT",
-        "value": 0.223,
-        "tol": 0.002,
-        "min": 0.221,
-        "max": 0.225,
-        "display": "0.223",
-        "isExact": false
-      },
-      "solutionSteps": [
-        "$P_\\theta(X_{(1)} > 1.5) = [P_\\theta(X > 1.5)]^3$.",
-        "For $\\theta \\le 1 < 1.5$, this equals $e^{-3(1.5-\\theta)}$, strictly increasing in $\\theta$.",
-        "Thus $\\text{size} = \\sup_{\\theta \\le 1} e^{-3(1.5-\\theta)} = e^{-1.5} \\approx 0.2231 \\approx 0.223$."
-      ],
-      "commonMistake": "Forgetting the exponent $n = 3$ in $X_{(1)} - \\theta \\sim \\mathrm{Exp}(n)$ (giving $e^{-0.5}$ instead of $e^{-1.5}$).",
-      "spotItFast": "$\\beta(\\theta)$ MSQ, $H_0:\\theta\\in(0,1]\\cup[2,\\infty)$, constrained $(\\alpha_1,\\alpha_2)$ PMF, $\\chi^2$ power bracketing. Shortcut: $\\beta(\\theta)=E[\\phi(\\mathbf{X})\\mid\\theta]$ on **all** $\\Omega$. Handle piecewise support where $\\beta(\\theta)=0$ or $1$. For disconnected $\\Omega_0$, check **every** component & local maxima!",
-      "trapNote": "Assuming size is always at the unique boundary point; asserting $\\lim_{\\theta\\to 0^+}\\beta(\\theta)=1$ when $\\beta=0$ near $0$; ignoring interior peaks."
-    },
-    {
-      "id": "testing-of-hypotheses-2027:Q14",
-      "unitId": "testing-of-hypotheses-2027",
-      "number": 14,
-      "label": "Q14",
+      "number": 8,
+      "label": "Q8",
       "module": "A",
       "patternId": "P03",
       "format": "NAT",
@@ -779,103 +548,10 @@
       "trapNote": "Assuming size is always at the unique boundary point; asserting $\\lim_{\\theta\\to 0^+}\\beta(\\theta)=1$ when $\\beta=0$ near $0$; ignoring interior peaks."
     },
     {
-      "id": "testing-of-hypotheses-2027:Q15",
+      "id": "testing-of-hypotheses-2027:Q9",
       "unitId": "testing-of-hypotheses-2027",
-      "number": 15,
-      "label": "Q15",
-      "module": "A",
-      "patternId": "P03",
-      "format": "MCQ",
-      "difficulty": "Trap-Heavy",
-      "marks": 2,
-      "targetTimeMin": 2,
-      "isHybridTwist": true,
-      "syllabusTag": "JAM MS 2027 · Sec. 10",
-      "statement": "Let $X$ be a discrete random variable with PMF\n$$f(x) = \\begin{cases} \\dfrac{2 + 4\\alpha_1 + \\alpha_2}{6}, & x = 1, \\\\[8pt] \\dfrac{2 - 2\\alpha_1 + \\alpha_2}{6}, & x = 2, \\\\[8pt] \\dfrac{1 - \\alpha_1 - \\alpha_2}{3}, & x = 3, \\end{cases}$$\nwhere $\\alpha_1 \\ge 0$, $\\alpha_2 \\ge 0$, and $\\alpha_1 + \\alpha_2 \\le 1$. For testing $H_0: \\alpha_1 + \\alpha_2 = 1$ against $H_1: \\alpha_1 = \\alpha_2 = 0$, the critical region $W = \\{2\\}$ has:",
-      "options": [
-        {
-          "id": "A",
-          "text": "$\\text{size} = 1/3$ and $\\text{power} = 1/2$"
-        },
-        {
-          "id": "B",
-          "text": "$\\text{size} = 1/2$ and $\\text{power} = 1/3$"
-        },
-        {
-          "id": "C",
-          "text": "$\\text{size} = 0$ and $\\text{power} = 1/3$"
-        },
-        {
-          "id": "D",
-          "text": "$\\text{size} = 1/2$ and $\\text{power} = 2/3$"
-        }
-      ],
-      "answer": {
-        "kind": "MCQ",
-        "correct": "B"
-      },
-      "solutionSteps": [
-        "Under $H_0$, substitute $\\alpha_2 = 1 - \\alpha_1$ ($\\alpha_1 \\in [0,1]$): $P_0(X=2) = \\frac{2 - 2\\alpha_1 + (1-\\alpha_1)}{6} = \\frac{1-\\alpha_1}{2}$.",
-        "Its supremum over $\\alpha_1\\in[0,1]$ is $\\frac{1}{2}$ (at $\\alpha_1=0,\\alpha_2=1$).",
-        "Under $H_1$ ($\\alpha_1=\\alpha_2=0$), $\\text{power} = f(2) = \\frac{2}{6} = \\frac{1}{3}$."
-      ],
-      "commonMistake": "Picking $\\alpha_1 = 1/2, \\alpha_2 = 1/2$ instead of maximizing $\\frac{1-\\alpha_1}{2}$ over $\\alpha_1\\in[0,1]$.",
-      "spotItFast": "$\\beta(\\theta)$ MSQ, $H_0:\\theta\\in(0,1]\\cup[2,\\infty)$, constrained $(\\alpha_1,\\alpha_2)$ PMF, $\\chi^2$ power bracketing. Shortcut: $\\beta(\\theta)=E[\\phi(\\mathbf{X})\\mid\\theta]$ on **all** $\\Omega$. Handle piecewise support where $\\beta(\\theta)=0$ or $1$. For disconnected $\\Omega_0$, check **every** component & local maxima!",
-      "trapNote": "Assuming size is always at the unique boundary point; asserting $\\lim_{\\theta\\to 0^+}\\beta(\\theta)=1$ when $\\beta=0$ near $0$; ignoring interior peaks."
-    },
-    {
-      "id": "testing-of-hypotheses-2027:Q16",
-      "unitId": "testing-of-hypotheses-2027",
-      "number": 16,
-      "label": "Q16",
-      "module": "A",
-      "patternId": "P03",
-      "format": "MSQ",
-      "difficulty": "Exam-Standard",
-      "marks": 2,
-      "targetTimeMin": 1.5,
-      "isHybridTwist": false,
-      "syllabusTag": "JAM MS 2027 · Sec. 10",
-      "statement": "Let $X_1, \\dots, X_n$ ($n > 1$) be a random sample from $N(\\mu, 1)$, where $\\mu \\in \\mathbb{R}$ is unknown. Let $\\alpha \\in (0,1)$ and $\\delta > 0$. For testing $H_0: \\mu = 0$ against $H_1: \\mu = \\delta$, let $\\beta(\\alpha, \\delta, n)$ denote the power of the size-$\\alpha$ test that rejects $H_0$ iff $\\bar{X} > c_\\alpha$. Which of the following statements is/are **TRUE**?",
-      "options": [
-        {
-          "id": "A",
-          "text": "For fixed $\\delta$ and $n$, $\\beta$ strictly increases as $\\alpha$ increases."
-        },
-        {
-          "id": "B",
-          "text": "For fixed $\\alpha$ and $n$, $\\beta$ strictly increases as $\\delta$ increases."
-        },
-        {
-          "id": "C",
-          "text": "For fixed $\\alpha$ and $\\delta$, $\\beta$ strictly increases as $n$ increases."
-        },
-        {
-          "id": "D",
-          "text": "For fixed $\\delta$ and $n$, $\\beta$ decreases as $\\alpha$ increases."
-        }
-      ],
-      "answer": {
-        "kind": "MSQ",
-        "correct": [
-          "A",
-          "B",
-          "C"
-        ]
-      },
-      "solutionSteps": [
-        "Power is $\\beta(\\alpha,\\delta,n) = 1 - \\Phi(z_\\alpha - \\sqrt{n}\\delta)$.",
-        "Increasing $\\alpha$ lowers $z_\\alpha$; increasing $\\delta$ or $n$ increases $\\sqrt{n}\\delta$ — in all three cases $z_\\alpha - \\sqrt{n}\\delta$ decreases, so $\\beta$ strictly increases (A, B, C true; D false)."
-      ],
-      "commonMistake": "Confusing $z_\\alpha$ (which *decreases* when $\\alpha$ increases) with $\\Phi^{-1}(\\alpha)$.",
-      "spotItFast": "$\\beta(\\theta)$ MSQ, $H_0:\\theta\\in(0,1]\\cup[2,\\infty)$, constrained $(\\alpha_1,\\alpha_2)$ PMF, $\\chi^2$ power bracketing. Shortcut: $\\beta(\\theta)=E[\\phi(\\mathbf{X})\\mid\\theta]$ on **all** $\\Omega$. Handle piecewise support where $\\beta(\\theta)=0$ or $1$. For disconnected $\\Omega_0$, check **every** component & local maxima!",
-      "trapNote": "Assuming size is always at the unique boundary point; asserting $\\lim_{\\theta\\to 0^+}\\beta(\\theta)=1$ when $\\beta=0$ near $0$; ignoring interior peaks."
-    },
-    {
-      "id": "testing-of-hypotheses-2027:Q17",
-      "unitId": "testing-of-hypotheses-2027",
-      "number": 17,
-      "label": "Q17",
+      "number": 9,
+      "label": "Q9",
       "module": "A",
       "patternId": "P03",
       "format": "MCQ",
@@ -917,43 +593,10 @@
       "trapNote": "Assuming size is always at the unique boundary point; asserting $\\lim_{\\theta\\to 0^+}\\beta(\\theta)=1$ when $\\beta=0$ near $0$; ignoring interior peaks."
     },
     {
-      "id": "testing-of-hypotheses-2027:Q18",
+      "id": "testing-of-hypotheses-2027:Q10",
       "unitId": "testing-of-hypotheses-2027",
-      "number": 18,
-      "label": "Q18",
-      "module": "A",
-      "patternId": "P04",
-      "format": "NAT",
-      "difficulty": "Core",
-      "marks": 1,
-      "targetTimeMin": 2,
-      "isHybridTwist": false,
-      "syllabusTag": "JAM MS 2027 · Sec. 10",
-      "statement": "Let $X_1, \\dots, X_n$ be a random sample from $N(\\theta, 1)$, where $\\theta \\in \\{0, 1\\}$. To test $H_0: \\theta = 0$ against $H_1: \\theta = 1$, a test rejects $H_0$ iff $\\bar{X} > 0.35$. Find the minimum sample size $n$ required so that $P(\\text{Type-I error}) \\le 0.05$ and the power of the test is at least $0.90$. *(Integer. Use $\\Phi(1.645) = 0.95$ and $\\Phi(1.282) = 0.90$.)*",
-      "options": [],
-      "answer": {
-        "kind": "NAT",
-        "value": 23,
-        "tol": 0,
-        "min": 23,
-        "max": 23,
-        "display": "23",
-        "isExact": true
-      },
-      "solutionSteps": [
-        "Type-I: $0.35\\sqrt{n} \\ge 1.645 \\implies \\sqrt{n} \\ge 4.7 \\implies n \\ge 22.09$.",
-        "Power: $0.65\\sqrt{n} \\ge 1.282 \\implies \\sqrt{n} \\ge 1.972 \\implies n \\ge 3.89$.",
-        "Both hold iff $n \\ge \\max(22.09, 3.89) \\implies n_{\\min} = 23$."
-      ],
-      "commonMistake": "Rounding $22.09$ down to $22$ instead of taking the ceiling $\\lceil 22.09 \\rceil = 23$.",
-      "spotItFast": "“Minimum sample size $n$”, both Type-I and power bounds, “using CLT” with $\\Phi/z$ supplied. Shortcut: Fixed cutoff: write $\\alpha\\le\\alpha_0$ and $\\mathrm{power}\\ge 1-\\beta_0$ as inequalities in $\\sqrt{n}$; take $n_{\\min}=\\lceil\\max(n_1,n_2)\\rceil$. Optimal MP Normal: $n\\ge\\left[\\frac{(z_\\alpha+z_\\beta)\\sigma}{\\mu_1-\\mu_0}\\right]^2$. CLT: replace $\\sigma_0,\\sigma_1$ separately!",
-      "trapNote": "Rounding $n$ down instead of taking ceiling $\\lceil\\cdot\\rceil$; using $\\sigma_0$ under $H_1$ in CLT Poisson/Bernoulli power; forgetting $z_{\\alpha/2}$ in two-sided test."
-    },
-    {
-      "id": "testing-of-hypotheses-2027:Q19",
-      "unitId": "testing-of-hypotheses-2027",
-      "number": 19,
-      "label": "Q19",
+      "number": 10,
+      "label": "Q10",
       "module": "A",
       "patternId": "P04",
       "format": "NAT",
@@ -981,75 +624,10 @@
       "trapNote": "Rounding $n$ down instead of taking ceiling $\\lceil\\cdot\\rceil$; using $\\sigma_0$ under $H_1$ in CLT Poisson/Bernoulli power; forgetting $z_{\\alpha/2}$ in two-sided test."
     },
     {
-      "id": "testing-of-hypotheses-2027:Q20",
+      "id": "testing-of-hypotheses-2027:Q11",
       "unitId": "testing-of-hypotheses-2027",
-      "number": 20,
-      "label": "Q20",
-      "module": "A",
-      "patternId": "P04",
-      "format": "NAT",
-      "difficulty": "Exam-Standard",
-      "marks": 2,
-      "targetTimeMin": 2,
-      "isHybridTwist": true,
-      "syllabusTag": "JAM MS 2027 · Sec. 10",
-      "statement": "Let $X_1, \\dots, X_n$ be a random sample from $N(\\mu, 9)$, where $\\mu \\in \\{20, 18\\}$. For testing $H_0: \\mu = 20$ against $H_1: \\mu = 18$, a test rejects $H_0$ iff $\\bar{X} \\le 19.2$. Find the minimum sample size $n$ so that $P(\\text{Type-I error}) \\le 0.05$ and the power is at least $0.85$. *(Integer. Use $z_{0.05} = 1.645$ and $z_{0.15} = 1.036$.)*",
-      "options": [],
-      "answer": {
-        "kind": "NAT",
-        "value": 39,
-        "tol": 0,
-        "min": 39,
-        "max": 39,
-        "display": "39",
-        "isExact": true
-      },
-      "solutionSteps": [
-        "Left tail!",
-        "Under $H_0$ ($\\mu=20$): $\\frac{19.2-20}{3/\\sqrt{n}} \\le -1.645 \\implies \\frac{0.8\\sqrt{n}}{3} \\ge 1.645 \\implies n \\ge (6.16875)^2 = 38.05$.",
-        "Under $H_1$ ($\\mu=18$): $\\frac{1.2\\sqrt{n}}{3} \\ge 1.036 \\implies n \\ge (2.59)^2 = 6.71$.",
-        "Thus $n_{\\min} = 39$."
-      ],
-      "commonMistake": "Using $z_{0.10} = 1.282$ instead of $z_{0.15} = 1.036$, or rounding $38.05$ down to $38$.",
-      "spotItFast": "“Minimum sample size $n$”, both Type-I and power bounds, “using CLT” with $\\Phi/z$ supplied. Shortcut: Fixed cutoff: write $\\alpha\\le\\alpha_0$ and $\\mathrm{power}\\ge 1-\\beta_0$ as inequalities in $\\sqrt{n}$; take $n_{\\min}=\\lceil\\max(n_1,n_2)\\rceil$. Optimal MP Normal: $n\\ge\\left[\\frac{(z_\\alpha+z_\\beta)\\sigma}{\\mu_1-\\mu_0}\\right]^2$. CLT: replace $\\sigma_0,\\sigma_1$ separately!",
-      "trapNote": "Rounding $n$ down instead of taking ceiling $\\lceil\\cdot\\rceil$; using $\\sigma_0$ under $H_1$ in CLT Poisson/Bernoulli power; forgetting $z_{\\alpha/2}$ in two-sided test."
-    },
-    {
-      "id": "testing-of-hypotheses-2027:Q21",
-      "unitId": "testing-of-hypotheses-2027",
-      "number": 21,
-      "label": "Q21",
-      "module": "A",
-      "patternId": "P04",
-      "format": "NAT",
-      "difficulty": "Trap-Heavy",
-      "marks": 2,
-      "targetTimeMin": 2.5,
-      "isHybridTwist": true,
-      "syllabusTag": "JAM MS 2027 · Sec. 10",
-      "statement": "Let $X_1, \\dots, X_n$ be a random sample from $N(\\theta, 4)$. To test $H_0: \\theta = 0$ against $H_1: \\theta \\ne 0$, the size-$0.05$ two-sided test rejects $H_0$ iff $\\frac{\\sqrt{n}|\\bar{X}|}{2} > 1.96$. Assuming the lower-tail contribution $P(\\frac{\\sqrt{n}\\bar{X}}{2} < -1.96 \\mid \\theta = 1)$ is negligible, find the minimum sample size $n$ so that the power at $\\theta = 1$ is at least $0.90$. *(Integer. Use $z_{0.025} = 1.96$ and $z_{0.10} = 1.282$.)*",
-      "options": [],
-      "answer": {
-        "kind": "NAT",
-        "value": 43,
-        "tol": 0,
-        "min": 43,
-        "max": 43,
-        "display": "43",
-        "isExact": true
-      },
-      "solutionSteps": [
-        "Under $\\theta = 1$, upper-tail power is $P\\!\\left(\\frac{\\sqrt{n}(\\bar{X}-1)}{2} > 1.96 - \\frac{\\sqrt{n}}{2}\\right) \\ge 0.90 \\iff \\frac{\\sqrt{n}}{2} - 1.96 \\ge 1.282 \\iff \\sqrt{n} \\ge 6.484 \\implies n \\ge 42.04 \\implies n_{\\min} = 43$."
-      ],
-      "commonMistake": "Using the one-sided $z_{0.05} = 1.645$ instead of the two-sided $z_{0.025} = 1.96$ (which wrongly gives $n = 35$).",
-      "spotItFast": "“Minimum sample size $n$”, both Type-I and power bounds, “using CLT” with $\\Phi/z$ supplied. Shortcut: Fixed cutoff: write $\\alpha\\le\\alpha_0$ and $\\mathrm{power}\\ge 1-\\beta_0$ as inequalities in $\\sqrt{n}$; take $n_{\\min}=\\lceil\\max(n_1,n_2)\\rceil$. Optimal MP Normal: $n\\ge\\left[\\frac{(z_\\alpha+z_\\beta)\\sigma}{\\mu_1-\\mu_0}\\right]^2$. CLT: replace $\\sigma_0,\\sigma_1$ separately!",
-      "trapNote": "Rounding $n$ down instead of taking ceiling $\\lceil\\cdot\\rceil$; using $\\sigma_0$ under $H_1$ in CLT Poisson/Bernoulli power; forgetting $z_{\\alpha/2}$ in two-sided test."
-    },
-    {
-      "id": "testing-of-hypotheses-2027:Q22",
-      "unitId": "testing-of-hypotheses-2027",
-      "number": 22,
-      "label": "Q22",
+      "number": 11,
+      "label": "Q11",
       "module": "A",
       "patternId": "P04",
       "format": "NAT",
@@ -1079,76 +657,10 @@
       "trapNote": "Rounding $n$ down instead of taking ceiling $\\lceil\\cdot\\rceil$; using $\\sigma_0$ under $H_1$ in CLT Poisson/Bernoulli power; forgetting $z_{\\alpha/2}$ in two-sided test."
     },
     {
-      "id": "testing-of-hypotheses-2027:Q23",
+      "id": "testing-of-hypotheses-2027:Q12",
       "unitId": "testing-of-hypotheses-2027",
-      "number": 23,
-      "label": "Q23",
-      "module": "B",
-      "patternId": "P05",
-      "format": "NAT",
-      "difficulty": "Core",
-      "marks": 1,
-      "targetTimeMin": 1.5,
-      "isHybridTwist": false,
-      "syllabusTag": "JAM MS 2027 · Sec. 10",
-      "statement": "Let $X$ be a single observation from a continuous distribution on $(0,1)$. To test $H_0: f_0(x) = 1$ against $H_1: f_1(x) = 3x^2$, find the power of the most powerful test of size $\\alpha = 0.2$. *(Round to 3 decimal places.)*",
-      "options": [],
-      "answer": {
-        "kind": "NAT",
-        "value": 0.488,
-        "tol": 0.002,
-        "min": 0.486,
-        "max": 0.49,
-        "display": "0.488",
-        "isExact": false
-      },
-      "solutionSteps": [
-        "$f_1/f_0 = 3x^2$ is increasing on $(0,1)$, so reject iff $X \\ge c$.",
-        "Size: $1 - c = 0.2 \\implies c = 0.8$.",
-        "Power $= \\int_{0.8}^1 3x^2\\,dx = 1 - 0.8^3 = 0.488$."
-      ],
-      "commonMistake": "Computing $c^3 = 0.512$ instead of $1 - c^3 = 0.488$.",
-      "spotItFast": "Simple vs simple, $n=1$ power PDFs, linear PDF $2\\theta x+1-\\theta$, $U(-1,1)$ vs $1-|x|$, Laplace vs $N(0,1)$. Shortcut: $W=\\{\\mathbf{x}: f_1/f_0\\ge k\\}$. Different families: inspect $\\ln(f_1/f_0)$ directly — can yield middle ($|x|\\le c$), double-interval ($1-c\\le |x|\\le 1+c$), or $\\sum(|x_i|-1)^2\\le c$!",
-      "trapNote": "Flipping sign when $f_1/f_0$ decreases; blindly taking single tail when $\\Lambda(x)$ is non-monotone in $x$."
-    },
-    {
-      "id": "testing-of-hypotheses-2027:Q24",
-      "unitId": "testing-of-hypotheses-2027",
-      "number": 24,
-      "label": "Q24",
-      "module": "B",
-      "patternId": "P05",
-      "format": "NAT",
-      "difficulty": "Exam-Standard",
-      "marks": 2,
-      "targetTimeMin": 1.5,
-      "isHybridTwist": true,
-      "syllabusTag": "JAM MS 2027 · Sec. 10",
-      "statement": "Let $X$ be a single observation on $(0,1)$ with PDF $f_0(x) = 2x$ under $H_0$ and $f_1(x) = 2(1 - x)$ under $H_1$. Find the power of the most powerful test of size $\\alpha = 0.36$. *(Exact or round to 2 decimal places.)*",
-      "options": [],
-      "answer": {
-        "kind": "NAT",
-        "value": 0.84,
-        "tol": 0.01,
-        "min": 0.83,
-        "max": 0.85,
-        "display": "0.84",
-        "isExact": false
-      },
-      "solutionSteps": [
-        "$f_1/f_0 = \\frac{1-x}{x}$ is **decreasing** on $(0,1)$, so reject iff $X \\le c$ (left tail!).",
-        "Size: $\\int_0^c 2x\\,dx = c^2 = 0.36 \\implies c = 0.6$.",
-        "Power $= \\int_0^{0.6} 2(1-x)\\,dx = [2x - x^2]_0^{0.6} = 1.2 - 0.36 = 0.84$."
-      ],
-      "commonMistake": "Taking the right tail $X \\ge c$ without checking that $(1-x)/x$ decreases in $x$.",
-      "spotItFast": "Simple vs simple, $n=1$ power PDFs, linear PDF $2\\theta x+1-\\theta$, $U(-1,1)$ vs $1-|x|$, Laplace vs $N(0,1)$. Shortcut: $W=\\{\\mathbf{x}: f_1/f_0\\ge k\\}$. Different families: inspect $\\ln(f_1/f_0)$ directly — can yield middle ($|x|\\le c$), double-interval ($1-c\\le |x|\\le 1+c$), or $\\sum(|x_i|-1)^2\\le c$!",
-      "trapNote": "Flipping sign when $f_1/f_0$ decreases; blindly taking single tail when $\\Lambda(x)$ is non-monotone in $x$."
-    },
-    {
-      "id": "testing-of-hypotheses-2027:Q25",
-      "unitId": "testing-of-hypotheses-2027",
-      "number": 25,
-      "label": "Q25",
+      "number": 12,
+      "label": "Q12",
       "module": "B",
       "patternId": "P05",
       "format": "MCQ",
@@ -1190,59 +702,10 @@
       "trapNote": "Flipping sign when $f_1/f_0$ decreases; blindly taking single tail when $\\Lambda(x)$ is non-monotone in $x$."
     },
     {
-      "id": "testing-of-hypotheses-2027:Q26",
+      "id": "testing-of-hypotheses-2027:Q13",
       "unitId": "testing-of-hypotheses-2027",
-      "number": 26,
-      "label": "Q26",
-      "module": "B",
-      "patternId": "P05",
-      "format": "MSQ",
-      "difficulty": "Exam-Standard",
-      "marks": 2,
-      "targetTimeMin": 1.5,
-      "isHybridTwist": false,
-      "syllabusTag": "JAM MS 2027 · Sec. 10",
-      "statement": "Let $X$ be a single observation from the PDF\n$$f(x;\\theta) = \\begin{cases} 2\\theta x + 1 - \\theta, & 0 < x < 1, \\\\ 0, & \\text{otherwise}, \\end{cases}$$\nwhere $-1 \\le \\theta \\le 1$. For testing $H_0: \\theta = 0$ against $H_1: \\theta = 1$ at size $\\alpha = 0.2$, the most powerful test rejects $H_0$ for which of the following observed values of $X$?",
-      "options": [
-        {
-          "id": "A",
-          "text": "$0.75$"
-        },
-        {
-          "id": "B",
-          "text": "$0.82$"
-        },
-        {
-          "id": "C",
-          "text": "$0.91$"
-        },
-        {
-          "id": "D",
-          "text": "$0.98$"
-        }
-      ],
-      "answer": {
-        "kind": "MSQ",
-        "correct": [
-          "B",
-          "C",
-          "D"
-        ]
-      },
-      "solutionSteps": [
-        "$f_0(x) = 1$ and $f_1(x) = 2x$ on $(0,1)$.",
-        "Since $f_1/f_0 = 2x$ increases, CR is $X \\ge c$ with $1 - c = 0.2 \\implies c = 0.8$.",
-        "Thus $0.82, 0.91, 0.98 \\ge 0.8$ reject $H_0$, while $0.75 < 0.8$ does not."
-      ],
-      "commonMistake": "Using $X \\le 0.2$ (left tail) instead of $X \\ge 0.8$ (right tail).",
-      "spotItFast": "Simple vs simple, $n=1$ power PDFs, linear PDF $2\\theta x+1-\\theta$, $U(-1,1)$ vs $1-|x|$, Laplace vs $N(0,1)$. Shortcut: $W=\\{\\mathbf{x}: f_1/f_0\\ge k\\}$. Different families: inspect $\\ln(f_1/f_0)$ directly — can yield middle ($|x|\\le c$), double-interval ($1-c\\le |x|\\le 1+c$), or $\\sum(|x_i|-1)^2\\le c$!",
-      "trapNote": "Flipping sign when $f_1/f_0$ decreases; blindly taking single tail when $\\Lambda(x)$ is non-monotone in $x$."
-    },
-    {
-      "id": "testing-of-hypotheses-2027:Q27",
-      "unitId": "testing-of-hypotheses-2027",
-      "number": 27,
-      "label": "Q27",
+      "number": 13,
+      "label": "Q13",
       "module": "B",
       "patternId": "P05",
       "format": "NAT",
@@ -1272,10 +735,10 @@
       "trapNote": "Flipping sign when $f_1/f_0$ decreases; blindly taking single tail when $\\Lambda(x)$ is non-monotone in $x$."
     },
     {
-      "id": "testing-of-hypotheses-2027:Q28",
+      "id": "testing-of-hypotheses-2027:Q14",
       "unitId": "testing-of-hypotheses-2027",
-      "number": 28,
-      "label": "Q28",
+      "number": 14,
+      "label": "Q14",
       "module": "B",
       "patternId": "P05",
       "format": "MCQ",
@@ -1316,10 +779,10 @@
       "trapNote": "Flipping sign when $f_1/f_0$ decreases; blindly taking single tail when $\\Lambda(x)$ is non-monotone in $x$."
     },
     {
-      "id": "testing-of-hypotheses-2027:Q29",
+      "id": "testing-of-hypotheses-2027:Q15",
       "unitId": "testing-of-hypotheses-2027",
-      "number": 29,
-      "label": "Q29",
+      "number": 15,
+      "label": "Q15",
       "module": "B",
       "patternId": "P06",
       "format": "MSQ",
@@ -1365,77 +828,10 @@
       "trapNote": "Taking $\\ln(L_1/L_0)$ when support depends on $\\theta$; assuming MPCR is unique on flat $\\Lambda=1$ overlap."
     },
     {
-      "id": "testing-of-hypotheses-2027:Q30",
+      "id": "testing-of-hypotheses-2027:Q16",
       "unitId": "testing-of-hypotheses-2027",
-      "number": 30,
-      "label": "Q30",
-      "module": "B",
-      "patternId": "P06",
-      "format": "NAT",
-      "difficulty": "Exam-Standard",
-      "marks": 2,
-      "targetTimeMin": 1.5,
-      "isHybridTwist": false,
-      "syllabusTag": "JAM MS 2027 · Sec. 10",
-      "statement": "Let $X$ be a single observation from $U(0, \\theta)$, where $\\theta \\in \\{1, 2\\}$. Find the power of the most powerful test of size $\\alpha = 0.25$ for testing $H_0: \\theta = 1$ against $H_1: \\theta = 2$. *(Round to 3 decimal places.)*",
-      "options": [],
-      "answer": {
-        "kind": "NAT",
-        "value": 0.625,
-        "tol": 0.002,
-        "min": 0.623,
-        "max": 0.627,
-        "display": "0.625",
-        "isExact": false
-      },
-      "solutionSteps": [
-        "$\\Lambda = \\infty$ on $(1,2)$ [cost $0$, gain $0.5$]; $\\Lambda = 1/2$ on $(0,1)$ [cost $1$, gain $0.5$].",
-        "Take $(1,2)$ plus any length-$0.25$ subset of $(0,1)$ [gain $0.25 \\times 0.5 = 0.125$].",
-        "Total power $= 0.5 + 0.125 = 0.625$."
-      ],
-      "commonMistake": "Adding full $0.25$ instead of $0.25 \\times \\Lambda = 0.125$ from the overlap interval $(0,1)$.",
-      "spotItFast": "$U(\\theta,\\theta+1)$, $U(0,1)$ vs $U(0,b)$, discrete $U\\{1,\\dots,N\\}$, piecewise densities with mismatched supports. Shortcut: Rank disjoint pieces by $\\Lambda(x)=f_1/f_0$ largest to smallest. Take $\\Lambda=\\infty$ first (0 size cost, free power!). On flat-$\\Lambda$ tie piece, take any subset of remaining size (MPCR non-unique, power unique!). For $U(0,1)$ vs $U(\\delta,1+\\delta)$: $\\mathrm{Power}=\\min(1,\\alpha+\\delta)$.",
-      "trapNote": "Taking $\\ln(L_1/L_0)$ when support depends on $\\theta$; assuming MPCR is unique on flat $\\Lambda=1$ overlap."
-    },
-    {
-      "id": "testing-of-hypotheses-2027:Q31",
-      "unitId": "testing-of-hypotheses-2027",
-      "number": 31,
-      "label": "Q31",
-      "module": "B",
-      "patternId": "P06",
-      "format": "NAT",
-      "difficulty": "Exam-Standard",
-      "marks": 2,
-      "targetTimeMin": 1.5,
-      "isHybridTwist": true,
-      "syllabusTag": "JAM MS 2027 · Sec. 10",
-      "statement": "Let $X$ be a single observation from $U(0, \\theta)$, where $\\theta \\in \\{1, 2\\}$. Now consider the reversed test $H_0: \\theta = 2$ against $H_1: \\theta = 1$. Find the power of the most powerful test of size $\\alpha = 0.3$. *(Exact or round to 2 decimal places.)*",
-      "options": [],
-      "answer": {
-        "kind": "NAT",
-        "value": 0.6,
-        "tol": 0.01,
-        "min": 0.59,
-        "max": 0.61,
-        "display": "0.60",
-        "isExact": false
-      },
-      "solutionSteps": [
-        "Reversed!",
-        "$\\Lambda = 2$ on $(0,1)$ [cost $0.5$, gain $1$] and $\\Lambda = 0$ on $(1,2)$.",
-        "Since $\\alpha = 0.3 \\le 0.5$, take any subset of $(0,1)$ with $P_0 = 0.3$ (length $0.6$).",
-        "Power $= P_1 = 0.6 \\times 1 = 0.60$."
-      ],
-      "commonMistake": "Setting $A$ to length $0.3$ (forgetting $f_0 = 1/2$ on $(0,2)$ requires length $2\\alpha = 0.6$).",
-      "spotItFast": "$U(\\theta,\\theta+1)$, $U(0,1)$ vs $U(0,b)$, discrete $U\\{1,\\dots,N\\}$, piecewise densities with mismatched supports. Shortcut: Rank disjoint pieces by $\\Lambda(x)=f_1/f_0$ largest to smallest. Take $\\Lambda=\\infty$ first (0 size cost, free power!). On flat-$\\Lambda$ tie piece, take any subset of remaining size (MPCR non-unique, power unique!). For $U(0,1)$ vs $U(\\delta,1+\\delta)$: $\\mathrm{Power}=\\min(1,\\alpha+\\delta)$.",
-      "trapNote": "Taking $\\ln(L_1/L_0)$ when support depends on $\\theta$; assuming MPCR is unique on flat $\\Lambda=1$ overlap."
-    },
-    {
-      "id": "testing-of-hypotheses-2027:Q32",
-      "unitId": "testing-of-hypotheses-2027",
-      "number": 32,
-      "label": "Q32",
+      "number": 16,
+      "label": "Q16",
       "module": "B",
       "patternId": "P06",
       "format": "NAT",
@@ -1465,43 +861,10 @@
       "trapNote": "Taking $\\ln(L_1/L_0)$ when support depends on $\\theta$; assuming MPCR is unique on flat $\\Lambda=1$ overlap."
     },
     {
-      "id": "testing-of-hypotheses-2027:Q33",
+      "id": "testing-of-hypotheses-2027:Q17",
       "unitId": "testing-of-hypotheses-2027",
-      "number": 33,
-      "label": "Q33",
-      "module": "B",
-      "patternId": "P06",
-      "format": "NAT",
-      "difficulty": "Trap-Heavy",
-      "marks": 2,
-      "targetTimeMin": 2,
-      "isHybridTwist": true,
-      "syllabusTag": "JAM MS 2027 · Sec. 10",
-      "statement": "Let $X$ be a single observation with PDF $f_0(x) = 1$ on $(0,1)$ under $H_0$, and piecewise PDF\n$$f_1(x) = \\begin{cases} 0.5, & 0 < x < 1, \\\\ 1, & 1 \\le x < 1.5, \\\\ 0, & \\text{otherwise} \\end{cases}$$\nunder $H_1$. Find the power of the most powerful test of size $\\alpha = 0.4$. *(Exact or round to 2 decimal places.)*",
-      "options": [],
-      "answer": {
-        "kind": "NAT",
-        "value": 0.7,
-        "tol": 0.01,
-        "min": 0.69,
-        "max": 0.71,
-        "display": "0.70",
-        "isExact": false
-      },
-      "solutionSteps": [
-        "Rank pieces by $\\Lambda$: $[1,1.5)$ has $\\Lambda=\\infty$ [cost $0$, gain $0.5$]; $(0,1)$ has $\\Lambda=0.5$ [cost $1$, gain $0.5$].",
-        "Take $[1,1.5)$ plus any length-$0.4$ subset of $(0,1)$ [gain $0.4 \\times 0.5 = 0.2$].",
-        "Power $= 0.5 + 0.2 = 0.70$."
-      ],
-      "commonMistake": "Applying $\\ln(f_1/f_0)$ globally on piecewise supports with $f_0 = 0$ on $[1,1.5)$.",
-      "spotItFast": "$U(\\theta,\\theta+1)$, $U(0,1)$ vs $U(0,b)$, discrete $U\\{1,\\dots,N\\}$, piecewise densities with mismatched supports. Shortcut: Rank disjoint pieces by $\\Lambda(x)=f_1/f_0$ largest to smallest. Take $\\Lambda=\\infty$ first (0 size cost, free power!). On flat-$\\Lambda$ tie piece, take any subset of remaining size (MPCR non-unique, power unique!). For $U(0,1)$ vs $U(\\delta,1+\\delta)$: $\\mathrm{Power}=\\min(1,\\alpha+\\delta)$.",
-      "trapNote": "Taking $\\ln(L_1/L_0)$ when support depends on $\\theta$; assuming MPCR is unique on flat $\\Lambda=1$ overlap."
-    },
-    {
-      "id": "testing-of-hypotheses-2027:Q34",
-      "unitId": "testing-of-hypotheses-2027",
-      "number": 34,
-      "label": "Q34",
+      "number": 17,
+      "label": "Q17",
       "module": "B",
       "patternId": "P07",
       "format": "MCQ",
@@ -1543,114 +906,10 @@
       "trapNote": "Forgetting $\\gamma$ at the boundary point; using right tail for Geometric ($c(p)=\\ln(1-p)$ is decreasing $\\implies$ left tail!)."
     },
     {
-      "id": "testing-of-hypotheses-2027:Q35",
+      "id": "testing-of-hypotheses-2027:Q18",
       "unitId": "testing-of-hypotheses-2027",
-      "number": 35,
-      "label": "Q35",
-      "module": "B",
-      "patternId": "P07",
-      "format": "NAT",
-      "difficulty": "Exam-Standard",
-      "marks": 2,
-      "targetTimeMin": 2.5,
-      "isHybridTwist": false,
-      "syllabusTag": "JAM MS 2027 · Sec. 10",
-      "statement": "Let $X_1, X_2, X_3, X_4$ be i.i.d. $\\mathrm{Bernoulli}(p)$ random variables, where $p \\in \\{1/2, 1/4\\}$. Let $\\phi$ be the most powerful (possibly randomized) test of exact size $\\alpha = 7/16$ for testing $H_0: p = 1/2$ against $H_1: p = 1/4$. Find the power of $\\phi$. *(Round to 3 decimal places.)*",
-      "options": [],
-      "answer": {
-        "kind": "NAT",
-        "value": 0.809,
-        "tol": 0.002,
-        "min": 0.807,
-        "max": 0.811,
-        "display": "0.809",
-        "isExact": false
-      },
-      "solutionSteps": [
-        "$p$ goes down $\\implies$ left tail $S \\le c$.",
-        "At $p=1/2$: $P(S\\le 1)=5/16 < 7/16 < 11/16=P(S\\le 2)$.",
-        "Randomize at $s=2$: $\\gamma = \\frac{2/16}{6/16} = \\frac{1}{3}$.",
-        "Under $p=1/4$: $P(0)=\\frac{81}{256}$, $P(1)=\\frac{108}{256}$, $P(2)=\\frac{54}{256}$.",
-        "Power $= \\frac{81+108+18}{256} = \\frac{207}{256} \\approx 0.8086 \\approx 0.809$."
-      ],
-      "commonMistake": "Using $\\gamma = 1/2$ instead of $1/3$, or taking the right tail instead of the left tail.",
-      "spotItFast": "Discrete PMF table, “possibly randomized”, exact $\\alpha$ between CDF jumps, urn without replacement. Shortcut: $\\phi(x)=1$ if $\\Lambda>k$, $\\gamma\\in[0,1]$ if $\\Lambda=k$, $0$ if $\\Lambda<k$; solve $E_{H_0}[\\phi]=\\alpha$ for $\\gamma$, compute $E_{H_1}[\\phi]$. For discrete table, rank by $\\Lambda$ ($\\Lambda=\\infty$ first!).",
-      "trapNote": "Forgetting $\\gamma$ at the boundary point; using right tail for Geometric ($c(p)=\\ln(1-p)$ is decreasing $\\implies$ left tail!)."
-    },
-    {
-      "id": "testing-of-hypotheses-2027:Q36",
-      "unitId": "testing-of-hypotheses-2027",
-      "number": 36,
-      "label": "Q36",
-      "module": "B",
-      "patternId": "P07",
-      "format": "NAT",
-      "difficulty": "Trap-Heavy",
-      "marks": 2,
-      "targetTimeMin": 2,
-      "isHybridTwist": true,
-      "syllabusTag": "JAM MS 2027 · Sec. 10",
-      "statement": "Let $X$ be a single observation from a Geometric distribution with PMF $P(X = x; p) = p(1 - p)^{x-1}$, $x = 1, 2, 3, \\dots$, where $p \\in \\{1/2, 3/4\\}$. Find the power of the most powerful (possibly randomized) test of exact size $\\alpha = 5/8$ for testing $H_0: p = 1/2$ against $H_1: p = 3/4$. *(Round to 3 decimal places.)*",
-      "options": [],
-      "answer": {
-        "kind": "NAT",
-        "value": 0.844,
-        "tol": 0.002,
-        "min": 0.842,
-        "max": 0.846,
-        "display": "0.844",
-        "isExact": false
-      },
-      "solutionSteps": [
-        "Here $c(p)=\\ln(1-p)$ **decreases** in $p$, so $H_1: p=3/4 > 1/2$ rejects for **small** $X$ (left tail)!",
-        "Under $p=1/2$: $P(X=1)=1/2$, $P(X=2)=1/4$.",
-        "Size: $\\frac{1}{2}+\\frac{\\gamma}{4}=\\frac{5}{8}\\implies\\gamma=\\frac{1}{2}$.",
-        "Power at $p=3/4$: $\\frac{3}{4}+\\frac{1}{2}(\\frac{3}{4})(\\frac{1}{4}) = \\frac{27}{32} = 0.84375 \\approx 0.844$."
-      ],
-      "commonMistake": "Using right tail for Geometric just because $p_1 > p_0$!",
-      "spotItFast": "Discrete PMF table, “possibly randomized”, exact $\\alpha$ between CDF jumps, urn without replacement. Shortcut: $\\phi(x)=1$ if $\\Lambda>k$, $\\gamma\\in[0,1]$ if $\\Lambda=k$, $0$ if $\\Lambda<k$; solve $E_{H_0}[\\phi]=\\alpha$ for $\\gamma$, compute $E_{H_1}[\\phi]$. For discrete table, rank by $\\Lambda$ ($\\Lambda=\\infty$ first!).",
-      "trapNote": "Forgetting $\\gamma$ at the boundary point; using right tail for Geometric ($c(p)=\\ln(1-p)$ is decreasing $\\implies$ left tail!)."
-    },
-    {
-      "id": "testing-of-hypotheses-2027:Q37",
-      "unitId": "testing-of-hypotheses-2027",
-      "number": 37,
-      "label": "Q37",
-      "module": "B",
-      "patternId": "P07",
-      "format": "NAT",
-      "difficulty": "Exam-Standard",
-      "marks": 2,
-      "targetTimeMin": 2.5,
-      "isHybridTwist": true,
-      "syllabusTag": "JAM MS 2027 · Sec. 10",
-      "statement": "Let $X_1, X_2$ be i.i.d. $\\mathrm{Poisson}(\\lambda)$ random variables, where $\\lambda \\in \\{1, 1/2\\}$. Find the power of the most powerful (possibly randomized) test of exact size $\\alpha = 2.5 e^{-2}$ for testing $H_0: \\lambda = 1$ against $H_1: \\lambda = 1/2$. *(Round to 3 decimal places. Use $e^{-1} \\approx 0.3679$.)*",
-      "options": [],
-      "answer": {
-        "kind": "NAT",
-        "value": 0.644,
-        "tol": 0.002,
-        "min": 0.642,
-        "max": 0.646,
-        "display": "0.644",
-        "isExact": false
-      },
-      "solutionSteps": [
-        "$T = X_1 + X_2 \\sim \\mathrm{Poi}(2\\lambda)$.",
-        "Since $\\lambda$ decreases, left tail!",
-        "Under $H_0$ ($T\\sim\\mathrm{Poi}(2)$): $P(T=0)=e^{-2}$, $P(T=1)=2e^{-2}$.",
-        "Size: $e^{-2} + 2\\gamma e^{-2} = 2.5e^{-2} \\implies \\gamma = 0.75$.",
-        "Under $H_1$ ($T\\sim\\mathrm{Poi}(1)$): power $= (1 + 0.75)e^{-1} = 1.75(0.3679) \\approx 0.6438 \\approx 0.644$."
-      ],
-      "commonMistake": "Computing $P(T=1 \\mid \\lambda=1/2) = 2e^{-1}$ instead of $1\\cdot e^{-1}$ (forgetting $T$ has mean $2\\lambda = 1$).",
-      "spotItFast": "Discrete PMF table, “possibly randomized”, exact $\\alpha$ between CDF jumps, urn without replacement. Shortcut: $\\phi(x)=1$ if $\\Lambda>k$, $\\gamma\\in[0,1]$ if $\\Lambda=k$, $0$ if $\\Lambda<k$; solve $E_{H_0}[\\phi]=\\alpha$ for $\\gamma$, compute $E_{H_1}[\\phi]$. For discrete table, rank by $\\Lambda$ ($\\Lambda=\\infty$ first!).",
-      "trapNote": "Forgetting $\\gamma$ at the boundary point; using right tail for Geometric ($c(p)=\\ln(1-p)$ is decreasing $\\implies$ left tail!)."
-    },
-    {
-      "id": "testing-of-hypotheses-2027:Q38",
-      "unitId": "testing-of-hypotheses-2027",
-      "number": 38,
-      "label": "Q38",
+      "number": 18,
+      "label": "Q18",
       "module": "B",
       "patternId": "P07",
       "format": "NAT",
@@ -1682,10 +941,10 @@
       "trapNote": "Forgetting $\\gamma$ at the boundary point; using right tail for Geometric ($c(p)=\\ln(1-p)$ is decreasing $\\implies$ left tail!)."
     },
     {
-      "id": "testing-of-hypotheses-2027:Q39",
+      "id": "testing-of-hypotheses-2027:Q19",
       "unitId": "testing-of-hypotheses-2027",
-      "number": 39,
-      "label": "Q39",
+      "number": 19,
+      "label": "Q19",
       "module": "B",
       "patternId": "P07",
       "format": "NAT",
@@ -1715,100 +974,10 @@
       "trapNote": "Forgetting $\\gamma$ at the boundary point; using right tail for Geometric ($c(p)=\\ln(1-p)$ is decreasing $\\implies$ left tail!)."
     },
     {
-      "id": "testing-of-hypotheses-2027:Q40",
+      "id": "testing-of-hypotheses-2027:Q20",
       "unitId": "testing-of-hypotheses-2027",
-      "number": 40,
-      "label": "Q40",
-      "module": "B",
-      "patternId": "P08",
-      "format": "MCQ",
-      "difficulty": "Core",
-      "marks": 1,
-      "targetTimeMin": 1.5,
-      "isHybridTwist": false,
-      "syllabusTag": "JAM MS 2027 · Sec. 10",
-      "statement": "Let $X_1, \\dots, X_n$ be a random sample from the PDF\n$$f(x;\\theta) = \\begin{cases} \\dfrac{2x}{\\theta} e^{-x^2/\\theta}, & x > 0, \\\\ 0, & \\text{otherwise}, \\end{cases}$$\nwhere $\\theta \\in \\{2, 4\\}$. For testing $H_0: \\theta = 4$ against $H_1: \\theta = 2$, the most powerful test of size $\\alpha \\in (0,1)$ rejects $H_0$ iff:",
-      "options": [
-        {
-          "id": "A",
-          "text": "$\\frac{1}{2}\\sum_{i=1}^n X_i^2 \\ge \\chi^2_{2n,\\alpha}$"
-        },
-        {
-          "id": "B",
-          "text": "$\\frac{1}{2}\\sum_{i=1}^n X_i^2 \\le \\chi^2_{2n,1-\\alpha}$"
-        },
-        {
-          "id": "C",
-          "text": "$\\sum_{i=1}^n X_i^2 \\le \\chi^2_{2n,1-\\alpha}$"
-        },
-        {
-          "id": "D",
-          "text": "$\\frac{1}{2}\\sum_{i=1}^n X_i^2 \\le \\chi^2_{n,1-\\alpha}$"
-        }
-      ],
-      "answer": {
-        "kind": "MCQ",
-        "correct": "B"
-      },
-      "solutionSteps": [
-        "Write $f = (\\frac{1}{\\theta})^1 (2x) e^{-\\frac{1}{\\theta}x^2}$ ($g(\\theta)=1/\\theta$, $\\alpha=1$, $h(x)=x^2$).",
-        "Pivot: $Q = \\frac{2}{\\theta_0}\\sum X_i^2 = \\frac{1}{2}\\sum X_i^2 \\sim \\chi^2_{2n}$ under $\\theta_0=4$.",
-        "From $\\theta_0=4$ to $\\theta_1=2$, $g(\\theta)$ goes **UP** $\\implies$ Opposite-of-$g(\\theta)$ gives left tail: $Q \\le \\chi^2_{2n,1-\\alpha}$."
-      ],
-      "commonMistake": "Copying $\\theta_1 < \\theta_0 \\implies$ right tail wrong, or using $\\mathrm{df}=n$ instead of $2n$.",
-      "spotItFast": "Exponential/Gamma/Rayleigh/Beta/Pareto/Weibull/Laplace PDF; $n=1$ or $n=2$ $N(\\mu_0,\\sigma^2)$ power. Shortcut: $f=C[g(\\theta)]^\\alpha b(x)e^{-g(\\theta)h(x)}$ ($\\theta$-free support, NO leftover $e^{c\\theta}$ or $1-e^{-\\theta}$!) $\\implies Q=2g(\\theta_0)\\sum h(X_i)\\sim\\chi^2_{2n\\alpha}$. $g\\uparrow\\implies Q\\le\\chi^2_{2n\\alpha,1-\\alpha}$; $g\\downarrow\\implies Q\\ge\\chi^2_{2n\\alpha,\\alpha}$. If $2n\\alpha=2$ ($\\chi^2_2$), let $r=g(\\theta_1)/g(\\theta_0)$: right tail $\\mathrm{Power}=\\alpha^r$, left tail $1-(1-\\alpha)^r$.",
-      "trapNote": "Leaving $e^{c\\theta}$ outside in shifted Exp ($x>c$); applying $\\chi^2$ pivot to truncated Exp; copying $\\theta_1\\gtrless\\theta_0$ directly instead of $g(\\theta)$."
-    },
-    {
-      "id": "testing-of-hypotheses-2027:Q41",
-      "unitId": "testing-of-hypotheses-2027",
-      "number": 41,
-      "label": "Q41",
-      "module": "B",
-      "patternId": "P08",
-      "format": "MCQ",
-      "difficulty": "Exam-Standard",
-      "marks": 2,
-      "targetTimeMin": 1.5,
-      "isHybridTwist": true,
-      "syllabusTag": "JAM MS 2027 · Sec. 10",
-      "statement": "Let $X_1, \\dots, X_n$ be a random sample from the known-shift exponential PDF $f(x;\\theta) = \\theta e^{-\\theta(x - 3)}$ for $x > 3$ (and $0$ otherwise), where $\\theta \\in \\{1, 2\\}$. For testing $H_0: \\theta = 1$ against $H_1: \\theta = 2$, the most powerful test of size $\\alpha \\in (0,1)$ rejects $H_0$ iff:",
-      "options": [
-        {
-          "id": "A",
-          "text": "$2\\sum_{i=1}^n (X_i - 3) \\ge \\chi^2_{2n,\\alpha}$"
-        },
-        {
-          "id": "B",
-          "text": "$2\\sum_{i=1}^n X_i \\le \\chi^2_{2n,1-\\alpha}$"
-        },
-        {
-          "id": "C",
-          "text": "$2\\sum_{i=1}^n (X_i - 3) \\le \\chi^2_{2n,1-\\alpha}$"
-        },
-        {
-          "id": "D",
-          "text": "$\\sum_{i=1}^n (X_i - 3) \\le \\chi^2_{2n,1-\\alpha}$"
-        }
-      ],
-      "answer": {
-        "kind": "MCQ",
-        "correct": "C"
-      },
-      "solutionSteps": [
-        "Absorb the shift: $f = \\theta^1 \\cdot 1 \\cdot e^{-\\theta(x-3)}$ ($x>3$, $\\theta$-free support!).",
-        "So $g(\\theta)=\\theta, \\alpha=1, h(x)=x-3 \\implies Q = 2\\theta_0\\sum(X_i-3) = 2\\sum(X_i-3)\\sim\\chi^2_{2n}$.",
-        "Since $g(\\theta)$ goes **UP** ($1 \\to 2$), left tail: $2\\sum(X_i-3) \\le \\chi^2_{2n,1-\\alpha}$."
-      ],
-      "commonMistake": "Leaving $e^{3\\theta}$ outside the exponent and mistakenly using $\\sum X_i$ instead of $\\sum(X_i-3)$.",
-      "spotItFast": "Exponential/Gamma/Rayleigh/Beta/Pareto/Weibull/Laplace PDF; $n=1$ or $n=2$ $N(\\mu_0,\\sigma^2)$ power. Shortcut: $f=C[g(\\theta)]^\\alpha b(x)e^{-g(\\theta)h(x)}$ ($\\theta$-free support, NO leftover $e^{c\\theta}$ or $1-e^{-\\theta}$!) $\\implies Q=2g(\\theta_0)\\sum h(X_i)\\sim\\chi^2_{2n\\alpha}$. $g\\uparrow\\implies Q\\le\\chi^2_{2n\\alpha,1-\\alpha}$; $g\\downarrow\\implies Q\\ge\\chi^2_{2n\\alpha,\\alpha}$. If $2n\\alpha=2$ ($\\chi^2_2$), let $r=g(\\theta_1)/g(\\theta_0)$: right tail $\\mathrm{Power}=\\alpha^r$, left tail $1-(1-\\alpha)^r$.",
-      "trapNote": "Leaving $e^{c\\theta}$ outside in shifted Exp ($x>c$); applying $\\chi^2$ pivot to truncated Exp; copying $\\theta_1\\gtrless\\theta_0$ directly instead of $g(\\theta)$."
-    },
-    {
-      "id": "testing-of-hypotheses-2027:Q42",
-      "unitId": "testing-of-hypotheses-2027",
-      "number": 42,
-      "label": "Q42",
+      "number": 20,
+      "label": "Q20",
       "module": "B",
       "patternId": "P08",
       "format": "MCQ",
@@ -1849,10 +1018,10 @@
       "trapNote": "Leaving $e^{c\\theta}$ outside in shifted Exp ($x>c$); applying $\\chi^2$ pivot to truncated Exp; copying $\\theta_1\\gtrless\\theta_0$ directly instead of $g(\\theta)$."
     },
     {
-      "id": "testing-of-hypotheses-2027:Q43",
+      "id": "testing-of-hypotheses-2027:Q21",
       "unitId": "testing-of-hypotheses-2027",
-      "number": 43,
-      "label": "Q43",
+      "number": 21,
+      "label": "Q21",
       "module": "B",
       "patternId": "P08",
       "format": "MSQ",
@@ -1897,10 +1066,10 @@
       "trapNote": "Leaving $e^{c\\theta}$ outside in shifted Exp ($x>c$); applying $\\chi^2$ pivot to truncated Exp; copying $\\theta_1\\gtrless\\theta_0$ directly instead of $g(\\theta)$."
     },
     {
-      "id": "testing-of-hypotheses-2027:Q44",
+      "id": "testing-of-hypotheses-2027:Q22",
       "unitId": "testing-of-hypotheses-2027",
-      "number": 44,
-      "label": "Q44",
+      "number": 22,
+      "label": "Q22",
       "module": "B",
       "patternId": "P08",
       "format": "NAT",
@@ -1931,59 +1100,10 @@
       "trapNote": "Leaving $e^{c\\theta}$ outside in shifted Exp ($x>c$); applying $\\chi^2$ pivot to truncated Exp; copying $\\theta_1\\gtrless\\theta_0$ directly instead of $g(\\theta)$."
     },
     {
-      "id": "testing-of-hypotheses-2027:Q45",
+      "id": "testing-of-hypotheses-2027:Q23",
       "unitId": "testing-of-hypotheses-2027",
-      "number": 45,
-      "label": "Q45",
-      "module": "B",
-      "patternId": "P09",
-      "format": "MSQ",
-      "difficulty": "Exam-Standard",
-      "marks": 2,
-      "targetTimeMin": 1.5,
-      "isHybridTwist": false,
-      "syllabusTag": "JAM MS 2027 · Sec. 10",
-      "statement": "Let $\\mathbf{X} = (X_1, \\dots, X_n)$ be a random sample from a family $\\{f(\\mathbf{x};\\theta) : \\theta \\in \\{\\theta_0, \\theta_1\\}\\}$ admitting a sufficient statistic $T(\\mathbf{X})$. For testing $H_0: \\theta = \\theta_0$ against $H_1: \\theta = \\theta_1$ at size $\\alpha \\in (0,1)$, which of the following statements is/are **TRUE**?",
-      "options": [
-        {
-          "id": "A",
-          "text": "By the factorization theorem, the likelihood ratio $L(\\mathbf{x};\\theta_1)/L(\\mathbf{x};\\theta_0)$ depends on $\\mathbf{x}$ only through $T(\\mathbf{x})$."
-        },
-        {
-          "id": "B",
-          "text": "Consequently, the Neyman–Pearson MP test can always be expressed as a function of $T(\\mathbf{X})$."
-        },
-        {
-          "id": "C",
-          "text": "If $f(\\mathbf{x};\\theta_0)$ and $f(\\mathbf{x};\\theta_1)$ are distinct densities, the power $\\beta$ of the MP test satisfies $\\beta \\ge \\alpha$ (in fact $\\beta > \\alpha$)."
-        },
-        {
-          "id": "D",
-          "text": "Any test based on a non-sufficient statistic always has strictly larger power than the MP test based on $T(\\mathbf{X})$."
-        }
-      ],
-      "answer": {
-        "kind": "MSQ",
-        "correct": [
-          "A",
-          "B",
-          "C"
-        ]
-      },
-      "solutionSteps": [
-        "By factorization $L(\\mathbf{x};\\theta) = g(T(\\mathbf{x}),\\theta)h(\\mathbf{x})$, $h(\\mathbf{x})$ cancels in $L_1/L_0$, so the NP test depends only on $T$ (A, B true).",
-        "Comparing against the trivial constant test $\\phi_0 \\equiv \\alpha$ (power $\\alpha$) gives $\\beta > \\alpha$ strictly whenever $f_0 \\ne f_1$ (C true).",
-        "(D) contradicts the NP lemma (False)."
-      ],
-      "commonMistake": "Thinking a non-sufficient statistic can beat the NP test built on a sufficient statistic.",
-      "spotItFast": "“Complementary test $1-\\phi$”, comparing $X_1>c_1$ vs $\\bar{X}>c_2$, reverse-matching $(H_0,H_1)$ pairs to a given CR. Shortcut: MP test depends only on sufficient statistic $T$. For any simple vs simple with $f_0\\ne f_1$, MP test has $\\beta > \\alpha$ strictly. **Swapped-Hypothesis:** $\\phi$ MP $(\\alpha,\\beta)$ for $H_0$ vs $H_1 \\implies 1-\\phi$ MP $(1-\\beta, 1-\\alpha)$ for $H_1$ vs $H_0$.",
-      "trapNote": "Giving size $\\beta$ (instead of $1-\\beta$) for $1-\\phi$; claiming $\\phi$ itself (instead of $1-\\phi$) is MP for swapped hypotheses."
-    },
-    {
-      "id": "testing-of-hypotheses-2027:Q46",
-      "unitId": "testing-of-hypotheses-2027",
-      "number": 46,
-      "label": "Q46",
+      "number": 23,
+      "label": "Q23",
       "module": "B",
       "patternId": "P09",
       "format": "NAT",
@@ -2013,59 +1133,10 @@
       "trapNote": "Giving size $\\beta$ (instead of $1-\\beta$) for $1-\\phi$; claiming $\\phi$ itself (instead of $1-\\phi$) is MP for swapped hypotheses."
     },
     {
-      "id": "testing-of-hypotheses-2027:Q47",
+      "id": "testing-of-hypotheses-2027:Q24",
       "unitId": "testing-of-hypotheses-2027",
-      "number": 47,
-      "label": "Q47",
-      "module": "B",
-      "patternId": "P09",
-      "format": "MSQ",
-      "difficulty": "Exam-Standard",
-      "marks": 2,
-      "targetTimeMin": 1.5,
-      "isHybridTwist": false,
-      "syllabusTag": "JAM MS 2027 · Sec. 10",
-      "statement": "Let $\\phi$ be a most powerful (possibly randomized) test of size $\\alpha = 0.12$ and power $\\beta = 0.72$ for testing $H_0: \\theta = \\theta_0$ against $H_1: \\theta = \\theta_1$. Consider the swapped problem $H_0^*: \\theta = \\theta_1$ against $H_1^*: \\theta = \\theta_0$, and define $\\psi = 1 - \\phi$. Which of the following statements is/are **TRUE**?",
-      "options": [
-        {
-          "id": "A",
-          "text": "$\\psi$ is a most powerful test of size $0.28$ for testing $H_0^*$ against $H_1^*$."
-        },
-        {
-          "id": "B",
-          "text": "The power of $\\psi$ for testing $H_0^*$ against $H_1^*$ is $0.88$."
-        },
-        {
-          "id": "C",
-          "text": "The sum of Type-I and Type-II error probabilities of $\\psi$ (for $H_0^*$ vs $H_1^*$) equals that of $\\phi$ (for $H_0$ vs $H_1$)."
-        },
-        {
-          "id": "D",
-          "text": "$\\phi$ itself is a most powerful test of size $0.72$ for testing $H_0^*$ against $H_1^*$."
-        }
-      ],
-      "answer": {
-        "kind": "MSQ",
-        "correct": [
-          "A",
-          "B",
-          "C"
-        ]
-      },
-      "solutionSteps": [
-        "By the Swapped-Hypothesis MP Property, $\\psi = 1 - \\phi$ is MP for $H_0^*$ vs $H_1^*$ with $\\mathrm{size} = 1 - \\beta = 0.28$ (A true) and $\\mathrm{power} = 1 - \\alpha = 0.88$ (B true).",
-        "Sum of errors: for $\\phi$ it is $0.12 + 0.28 = 0.40$; for $\\psi$ it is $0.28 + 0.12 = 0.40$ (C true).",
-        "(D) uses $\\phi$ instead of $1 - \\phi$ (False)."
-      ],
-      "commonMistake": "Saying $\\phi$ (rather than $1-\\phi$) is MP for the swapped hypotheses.",
-      "spotItFast": "“Complementary test $1-\\phi$”, comparing $X_1>c_1$ vs $\\bar{X}>c_2$, reverse-matching $(H_0,H_1)$ pairs to a given CR. Shortcut: MP test depends only on sufficient statistic $T$. For any simple vs simple with $f_0\\ne f_1$, MP test has $\\beta > \\alpha$ strictly. **Swapped-Hypothesis:** $\\phi$ MP $(\\alpha,\\beta)$ for $H_0$ vs $H_1 \\implies 1-\\phi$ MP $(1-\\beta, 1-\\alpha)$ for $H_1$ vs $H_0$.",
-      "trapNote": "Giving size $\\beta$ (instead of $1-\\beta$) for $1-\\phi$; claiming $\\phi$ itself (instead of $1-\\phi$) is MP for swapped hypotheses."
-    },
-    {
-      "id": "testing-of-hypotheses-2027:Q48",
-      "unitId": "testing-of-hypotheses-2027",
-      "number": 48,
-      "label": "Q48",
+      "number": 24,
+      "label": "Q24",
       "module": "B",
       "patternId": "P09",
       "format": "MCQ",
@@ -2106,10 +1177,10 @@
       "trapNote": "Giving size $\\beta$ (instead of $1-\\beta$) for $1-\\phi$; claiming $\\phi$ itself (instead of $1-\\phi$) is MP for swapped hypotheses."
     },
     {
-      "id": "testing-of-hypotheses-2027:Q49",
+      "id": "testing-of-hypotheses-2027:Q25",
       "unitId": "testing-of-hypotheses-2027",
-      "number": 49,
-      "label": "Q49",
+      "number": 25,
+      "label": "Q25",
       "module": "B",
       "patternId": "P09",
       "format": "MSQ",
@@ -2154,10 +1225,10 @@
       "trapNote": "Giving size $\\beta$ (instead of $1-\\beta$) for $1-\\phi$; claiming $\\phi$ itself (instead of $1-\\phi$) is MP for swapped hypotheses."
     },
     {
-      "id": "testing-of-hypotheses-2027:Q50",
+      "id": "testing-of-hypotheses-2027:Q26",
       "unitId": "testing-of-hypotheses-2027",
-      "number": 50,
-      "label": "Q50",
+      "number": 26,
+      "label": "Q26",
       "module": "C",
       "patternId": "P10",
       "format": "MSQ",
@@ -2203,54 +1274,10 @@
       "trapNote": "Mixing Gamma shape ($\\prod X_i$) vs rate ($\\sum X_i$); confusing rate vs mean Exp; forgetting factor $2$ in $2\\theta_0\\sum X_i\\sim\\chi^2_{2n}$ or $2\\sum|X_i|/\\theta_0\\sim\\chi^2_{2n}$."
     },
     {
-      "id": "testing-of-hypotheses-2027:Q51",
+      "id": "testing-of-hypotheses-2027:Q27",
       "unitId": "testing-of-hypotheses-2027",
-      "number": 51,
-      "label": "Q51",
-      "module": "C",
-      "patternId": "P10",
-      "format": "MCQ",
-      "difficulty": "Core",
-      "marks": 1,
-      "targetTimeMin": 1.5,
-      "isHybridTwist": false,
-      "syllabusTag": "JAM MS 2027 · Sec. 10",
-      "statement": "Let $X_1, \\dots, X_n$ be a random sample from $N(7, \\sigma^2)$, where $\\sigma^2 > 0$ is unknown. For testing $H_0: \\sigma^2 = 4$ against $H_1: \\sigma^2 < 4$, the UMP test of size $\\alpha \\in (0,1)$ rejects $H_0$ iff:",
-      "options": [
-        {
-          "id": "A",
-          "text": "$\\sum_{i=1}^n (X_i - 7)^2 \\le 4\\,\\chi^2_{n,1-\\alpha}$"
-        },
-        {
-          "id": "B",
-          "text": "$\\sum_{i=1}^n (X_i - 7)^2 \\le 4\\,\\chi^2_{n-1,1-\\alpha}$"
-        },
-        {
-          "id": "C",
-          "text": "$\\sum_{i=1}^n (X_i - \\bar{X})^2 \\le 4\\,\\chi^2_{n-1,1-\\alpha}$"
-        },
-        {
-          "id": "D",
-          "text": "$\\sum_{i=1}^n (X_i - 7)^2 \\ge 4\\,\\chi^2_{n,\\alpha}$"
-        }
-      ],
-      "answer": {
-        "kind": "MCQ",
-        "correct": "A"
-      },
-      "solutionSteps": [
-        "Mean $\\mu=7$ is **known**, so use $\\sum(X_i-7)^2/\\sigma_0^2 \\sim \\chi^2_n$ (NO df lost!).",
-        "Since $H_1: \\sigma^2 < 4$, take left tail: $\\sum(X_i-7)^2 \\le 4\\chi^2_{n,1-\\alpha}$."
-      ],
-      "commonMistake": "Replacing known $\\mu=7$ by $\\bar{X}$ and dropping df to $n-1$ (option C).",
-      "spotItFast": "Composite one-sided $H_1:\\theta>\\theta_0$ or $\\theta<\\theta_0$ in Normal, Exp, Gamma, Beta, Pareto, Laplace. Shortcut: Write $f=a(\\theta)b(x)\\exp(+c(\\theta)T(x))$: signed $c(\\theta)$ UP under $H_1 \\implies \\sum T\\ge k$; DOWN $\\implies \\sum T\\le k$. Normal 1-sample: tail matches $H_1$ directly (no sign traps!). Sum form: $\\sum X_i\\sim N(n\\theta_0,n\\sigma^2)$.",
-      "trapNote": "Mixing Gamma shape ($\\prod X_i$) vs rate ($\\sum X_i$); confusing rate vs mean Exp; forgetting factor $2$ in $2\\theta_0\\sum X_i\\sim\\chi^2_{2n}$ or $2\\sum|X_i|/\\theta_0\\sim\\chi^2_{2n}$."
-    },
-    {
-      "id": "testing-of-hypotheses-2027:Q52",
-      "unitId": "testing-of-hypotheses-2027",
-      "number": 52,
-      "label": "Q52",
+      "number": 27,
+      "label": "Q27",
       "module": "C",
       "patternId": "P10",
       "format": "MCQ",
@@ -2292,55 +1319,10 @@
       "trapNote": "Mixing Gamma shape ($\\prod X_i$) vs rate ($\\sum X_i$); confusing rate vs mean Exp; forgetting factor $2$ in $2\\theta_0\\sum X_i\\sim\\chi^2_{2n}$ or $2\\sum|X_i|/\\theta_0\\sim\\chi^2_{2n}$."
     },
     {
-      "id": "testing-of-hypotheses-2027:Q53",
+      "id": "testing-of-hypotheses-2027:Q28",
       "unitId": "testing-of-hypotheses-2027",
-      "number": 53,
-      "label": "Q53",
-      "module": "C",
-      "patternId": "P10",
-      "format": "MCQ",
-      "difficulty": "Exam-Standard",
-      "marks": 2,
-      "targetTimeMin": 1.5,
-      "isHybridTwist": false,
-      "syllabusTag": "JAM MS 2027 · Sec. 10",
-      "statement": "Let $X_1, \\dots, X_n$ be a random sample from the Laplace PDF $f(x;\\theta) = \\frac{1}{2\\theta}e^{-|x|/\\theta}$, $x \\in \\mathbb{R}$, $\\theta > 0$. For testing $H_0: \\theta \\ge 3$ against $H_1: \\theta < 3$, the UMP test of size $\\alpha \\in (0,1)$ rejects $H_0$ iff:",
-      "options": [
-        {
-          "id": "A",
-          "text": "$\\sum_{i=1}^n |X_i| \\le \\frac{3}{2}\\chi^2_{n,1-\\alpha}$"
-        },
-        {
-          "id": "B",
-          "text": "$\\sum_{i=1}^n |X_i| \\ge \\frac{3}{2}\\chi^2_{2n,\\alpha}$"
-        },
-        {
-          "id": "C",
-          "text": "$\\sum_{i=1}^n |X_i| \\le \\frac{3}{2}\\chi^2_{2n,1-\\alpha}$"
-        },
-        {
-          "id": "D",
-          "text": "$\\sum_{i=1}^n |X_i| \\le 3\\chi^2_{2n,1-\\alpha}$"
-        }
-      ],
-      "answer": {
-        "kind": "MCQ",
-        "correct": "C"
-      },
-      "solutionSteps": [
-        "Write $f = \\frac{1}{2}(\\frac{1}{\\theta})^1 e^{-(1/\\theta)|x|}$ ($g=1/\\theta$, $\\alpha=1$, $h=|x|$).",
-        "Pivot: $\\frac{2}{3}\\sum|X_i| \\sim \\chi^2_{2n}$.",
-        "Under $H_1:\\theta<3$, $g(\\theta)$ goes **UP** $\\implies$ left tail: $\\sum|X_i| \\le \\frac{3}{2}\\chi^2_{2n,1-\\alpha}$."
-      ],
-      "commonMistake": "Using $\\mathrm{df}=n$ instead of $2n$, or taking the right tail.",
-      "spotItFast": "Composite one-sided $H_1:\\theta>\\theta_0$ or $\\theta<\\theta_0$ in Normal, Exp, Gamma, Beta, Pareto, Laplace. Shortcut: Write $f=a(\\theta)b(x)\\exp(+c(\\theta)T(x))$: signed $c(\\theta)$ UP under $H_1 \\implies \\sum T\\ge k$; DOWN $\\implies \\sum T\\le k$. Normal 1-sample: tail matches $H_1$ directly (no sign traps!). Sum form: $\\sum X_i\\sim N(n\\theta_0,n\\sigma^2)$.",
-      "trapNote": "Mixing Gamma shape ($\\prod X_i$) vs rate ($\\sum X_i$); confusing rate vs mean Exp; forgetting factor $2$ in $2\\theta_0\\sum X_i\\sim\\chi^2_{2n}$ or $2\\sum|X_i|/\\theta_0\\sim\\chi^2_{2n}$."
-    },
-    {
-      "id": "testing-of-hypotheses-2027:Q54",
-      "unitId": "testing-of-hypotheses-2027",
-      "number": 54,
-      "label": "Q54",
+      "number": 28,
+      "label": "Q28",
       "module": "C",
       "patternId": "P10",
       "format": "MCQ",
@@ -2361,16 +1343,16 @@
         },
         {
           "id": "C",
-          "text": "$\\prod_{i=1}^n X_i < K$"
+          "text": "$\\prod_{i=1}^n X_i > K$"
         },
         {
           "id": "D",
-          "text": "$\\prod_{i=1}^n X_i > K$"
+          "text": "$\\prod_{i=1}^n X_i < K$"
         }
       ],
       "answer": {
         "kind": "MCQ",
-        "correct": "D"
+        "correct": "C"
       },
       "solutionSteps": [
         "Write $\\exp(c(\\alpha)T(x))$ with $T(x) = \\ln x$: $f \\propto e^{(\\alpha-1)\\ln x} e^{-\\beta x}$.",
@@ -2381,88 +1363,10 @@
       "trapNote": "Mixing Gamma shape ($\\prod X_i$) vs rate ($\\sum X_i$); confusing rate vs mean Exp; forgetting factor $2$ in $2\\theta_0\\sum X_i\\sim\\chi^2_{2n}$ or $2\\sum|X_i|/\\theta_0\\sim\\chi^2_{2n}$."
     },
     {
-      "id": "testing-of-hypotheses-2027:Q55",
+      "id": "testing-of-hypotheses-2027:Q29",
       "unitId": "testing-of-hypotheses-2027",
-      "number": 55,
-      "label": "Q55",
-      "module": "C",
-      "patternId": "P10",
-      "format": "MCQ",
-      "difficulty": "Exam-Standard",
-      "marks": 2,
-      "targetTimeMin": 1.5,
-      "isHybridTwist": true,
-      "syllabusTag": "JAM MS 2027 · Sec. 10",
-      "statement": "Let $X_1, \\dots, X_n$ be a random sample from the Pareto PDF $f(x;\\theta) = \\theta 2^\\theta x^{-(\\theta+1)}$ for $x > 2$ ($\\theta > 0$). For testing $H_0: \\theta \\le 1$ against $H_1: \\theta > 1$, the UMP test of size $\\alpha \\in (0,1)$ rejects $H_0$ iff:",
-      "options": [
-        {
-          "id": "A",
-          "text": "$2\\sum_{i=1}^n \\ln(X_i/2) \\ge \\chi^2_{2n,\\alpha}$"
-        },
-        {
-          "id": "B",
-          "text": "$2\\sum_{i=1}^n \\ln(X_i/2) \\le \\chi^2_{2n,1-\\alpha}$"
-        },
-        {
-          "id": "C",
-          "text": "$2\\sum_{i=1}^n \\ln X_i \\le \\chi^2_{2n,1-\\alpha}$"
-        },
-        {
-          "id": "D",
-          "text": "$2\\sum_{i=1}^n \\ln(X_i/2) \\le \\chi^2_{n,1-\\alpha}$"
-        }
-      ],
-      "answer": {
-        "kind": "MCQ",
-        "correct": "B"
-      },
-      "solutionSteps": [
-        "Write $f = \\theta^1 x^{-1} e^{-\\theta\\ln(x/2)}$ ($x>2$, $\\theta$-free support!).",
-        "Pivot at $\\theta_0=1$: $2\\sum\\ln(X_i/2) \\sim \\chi^2_{2n}$.",
-        "Under $H_1:\\theta>1$, $g(\\theta)=\\theta$ goes **UP** $\\implies$ left tail: $2\\sum\\ln(X_i/2) \\le \\chi^2_{2n,1-\\alpha}$."
-      ],
-      "commonMistake": "Leaving $2^\\theta$ outside and writing $\\ln X_i$ instead of $\\ln(X_i/2)$ (option C).",
-      "spotItFast": "Composite one-sided $H_1:\\theta>\\theta_0$ or $\\theta<\\theta_0$ in Normal, Exp, Gamma, Beta, Pareto, Laplace. Shortcut: Write $f=a(\\theta)b(x)\\exp(+c(\\theta)T(x))$: signed $c(\\theta)$ UP under $H_1 \\implies \\sum T\\ge k$; DOWN $\\implies \\sum T\\le k$. Normal 1-sample: tail matches $H_1$ directly (no sign traps!). Sum form: $\\sum X_i\\sim N(n\\theta_0,n\\sigma^2)$.",
-      "trapNote": "Mixing Gamma shape ($\\prod X_i$) vs rate ($\\sum X_i$); confusing rate vs mean Exp; forgetting factor $2$ in $2\\theta_0\\sum X_i\\sim\\chi^2_{2n}$ or $2\\sum|X_i|/\\theta_0\\sim\\chi^2_{2n}$."
-    },
-    {
-      "id": "testing-of-hypotheses-2027:Q56",
-      "unitId": "testing-of-hypotheses-2027",
-      "number": 56,
-      "label": "Q56",
-      "module": "C",
-      "patternId": "P11",
-      "format": "NAT",
-      "difficulty": "Exam-Standard",
-      "marks": 2,
-      "targetTimeMin": 2,
-      "isHybridTwist": false,
-      "syllabusTag": "JAM MS 2027 · Sec. 10",
-      "statement": "Let $X_1, \\dots, X_5$ be i.i.d. $\\mathrm{Bernoulli}(p)$ random variables ($p \\in (0,1)$), and let $S = \\sum_{i=1}^5 X_i$. For testing $H_0: p \\le 1/2$ against $H_1: p > 1/2$, the UMP randomized test of exact size $\\alpha = 1/4$ rejects with probability $1$ if $S > c$, with probability $\\gamma \\in (0,1)$ if $S = c$, and with probability $0$ if $S < c$. Find $c + \\gamma$. *(Exact decimal.)*",
-      "options": [],
-      "answer": {
-        "kind": "NAT",
-        "value": 3.2,
-        "tol": 0.01,
-        "min": 3.19,
-        "max": 3.21,
-        "display": "3.2",
-        "isExact": false
-      },
-      "solutionSteps": [
-        "Under $p=1/2$, $S\\sim\\mathrm{Bin}(5,1/2)$: $P(S=5)=\\frac{1}{32}$, $P(S=4)=\\frac{5}{32}$, $P(S=3)=\\frac{10}{32}$.",
-        "Since $\\frac{6}{32} < \\frac{1}{4}=\\frac{8}{32} < \\frac{16}{32}$, randomize at $c = 3$: $\\gamma = \\frac{8-6}{10} = 0.2$.",
-        "Thus $c + \\gamma = 3.2$."
-      ],
-      "commonMistake": "Randomizing at $s=4$ instead of $s=3$.",
-      "spotItFast": "“For which $\\alpha$ does size-$\\alpha$ non-randomized test NOT exist?”, find $(c,\\gamma)$ for UMP Bin/Geom/Poi. Shortcut: Non-randomized size-$\\alpha$ discrete UMP exists iff $\\alpha$ matches an exact tail probability $P_{\\theta_0}(S\\ge k)$ or $P_{\\theta_0}(S\\le k)$; randomized UMP always exists for all $\\alpha\\in(0,1)$ in 1-param exponential families!",
-      "trapNote": "Computing left-tail instead of right-tail attainable values; forgetting randomized UMP always exists for $\\alpha\\in(0,1)$; right-tail error on Geometric."
-    },
-    {
-      "id": "testing-of-hypotheses-2027:Q57",
-      "unitId": "testing-of-hypotheses-2027",
-      "number": 57,
-      "label": "Q57",
+      "number": 29,
+      "label": "Q29",
       "module": "C",
       "patternId": "P11",
       "format": "MCQ",
@@ -2483,16 +1387,16 @@
         },
         {
           "id": "C",
-          "text": "$11/16$"
+          "text": "$3/8$"
         },
         {
           "id": "D",
-          "text": "$3/8$"
+          "text": "$11/16$"
         }
       ],
       "answer": {
         "kind": "MCQ",
-        "correct": "D"
+        "correct": "C"
       },
       "solutionSteps": [
         "Right-tail probabilities of $\\mathrm{Bin}(4, 1/2)$ are: $k=4\\to\\frac{1}{16}$; $k=3\\to\\frac{5}{16}$; $k=2\\to\\frac{11}{16}$; $k=1\\to\\frac{15}{16}$; $k=0\\to 1$.",
@@ -2503,10 +1407,10 @@
       "trapNote": "Computing left-tail instead of right-tail attainable values; forgetting randomized UMP always exists for $\\alpha\\in(0,1)$; right-tail error on Geometric."
     },
     {
-      "id": "testing-of-hypotheses-2027:Q58",
+      "id": "testing-of-hypotheses-2027:Q30",
       "unitId": "testing-of-hypotheses-2027",
-      "number": 58,
-      "label": "Q58",
+      "number": 30,
+      "label": "Q30",
       "module": "C",
       "patternId": "P11",
       "format": "NAT",
@@ -2537,91 +1441,10 @@
       "trapNote": "Computing left-tail instead of right-tail attainable values; forgetting randomized UMP always exists for $\\alpha\\in(0,1)$; right-tail error on Geometric."
     },
     {
-      "id": "testing-of-hypotheses-2027:Q59",
+      "id": "testing-of-hypotheses-2027:Q31",
       "unitId": "testing-of-hypotheses-2027",
-      "number": 59,
-      "label": "Q59",
-      "module": "C",
-      "patternId": "P11",
-      "format": "NAT",
-      "difficulty": "Trap-Heavy",
-      "marks": 2,
-      "targetTimeMin": 2.5,
-      "isHybridTwist": true,
-      "syllabusTag": "JAM MS 2027 · Sec. 10",
-      "statement": "Let $X_1, X_2, X_3$ be i.i.d. $\\mathrm{Poisson}(\\lambda)$ random variables ($\\lambda > 0$). For testing $H_0: \\lambda \\le 1/3$ against $H_1: \\lambda > 1/3$, find the power of the UMP (possibly randomized) test of exact size $\\alpha = 1 - 2.25\\,e^{-1}$ at $\\lambda = 1$. *(Round to 3 decimal places. Use $e^{-3} \\approx 0.0498$.)*",
-      "options": [],
-      "answer": {
-        "kind": "NAT",
-        "value": 0.689,
-        "tol": 0.002,
-        "min": 0.687,
-        "max": 0.691,
-        "display": "0.689",
-        "isExact": false
-      },
-      "solutionSteps": [
-        "$T = \\sum_{i=1}^3 X_i \\sim \\mathrm{Poi}(3\\lambda)$, right tail.",
-        "At boundary $\\lambda_0=1/3$ ($T\\sim\\mathrm{Poi}(1)$): $P(T\\ge 3) = 1 - 2.5e^{-1}$, $P(T=2) = 0.5e^{-1}$.",
-        "Matching $\\alpha = 1 - 2.25e^{-1}$ gives $\\gamma = \\frac{0.25}{0.5} = 0.5$ at $T=2$.",
-        "At $\\lambda=1$ ($T\\sim\\mathrm{Poi}(3)$): power $= 1 - e^{-3}(1+3+4.5) + 0.5(4.5e^{-3}) = 1 - 6.25(0.0498) \\approx 0.6888 \\approx 0.689$."
-      ],
-      "commonMistake": "Evaluating $P(T=2)$ at $\\lambda=1/3$ instead of $\\lambda=1$ when computing power.",
-      "spotItFast": "“For which $\\alpha$ does size-$\\alpha$ non-randomized test NOT exist?”, find $(c,\\gamma)$ for UMP Bin/Geom/Poi. Shortcut: Non-randomized size-$\\alpha$ discrete UMP exists iff $\\alpha$ matches an exact tail probability $P_{\\theta_0}(S\\ge k)$ or $P_{\\theta_0}(S\\le k)$; randomized UMP always exists for all $\\alpha\\in(0,1)$ in 1-param exponential families!",
-      "trapNote": "Computing left-tail instead of right-tail attainable values; forgetting randomized UMP always exists for $\\alpha\\in(0,1)$; right-tail error on Geometric."
-    },
-    {
-      "id": "testing-of-hypotheses-2027:Q60",
-      "unitId": "testing-of-hypotheses-2027",
-      "number": 60,
-      "label": "Q60",
-      "module": "C",
-      "patternId": "P11",
-      "format": "MSQ",
-      "difficulty": "Exam-Standard",
-      "marks": 2,
-      "targetTimeMin": 1.5,
-      "isHybridTwist": true,
-      "syllabusTag": "JAM MS 2027 · Sec. 10",
-      "statement": "Let $X_1, \\dots, X_n$ be i.i.d. $\\mathrm{Bernoulli}(p)$, $p \\in (0,1)$, and $S = \\sum_{i=1}^n X_i$. For testing $H_0: p \\le p_0$ against $H_1: p > p_0$ ($0 < p_0 < 1$), which of the following statements is/are **TRUE**?",
-      "options": [
-        {
-          "id": "A",
-          "text": "A randomized UMP test of exact size $\\alpha$ exists for every $\\alpha \\in (0,1)$."
-        },
-        {
-          "id": "B",
-          "text": "A non-randomized UMP test of exact size $\\alpha$ exists only when $\\alpha = P_{p_0}(S \\ge k)$ for some $k \\in \\{1, \\dots, n\\}$."
-        },
-        {
-          "id": "C",
-          "text": "The power function of the randomized UMP test is strictly increasing in $p$ on $(0,1)$."
-        },
-        {
-          "id": "D",
-          "text": "The critical region of the UMP test depends on the specific alternative value $p_1 > p_0$."
-        }
-      ],
-      "answer": {
-        "kind": "MSQ",
-        "correct": [
-          "A",
-          "B",
-          "C"
-        ]
-      },
-      "solutionSteps": [
-        "One-parameter exponential family: randomized UMP exists for every $\\alpha\\in(0,1)$ (A true), non-randomized only at exact tail jumps $P_{p_0}(S\\ge k)$ (B true), power function is strictly increasing in $p$ (C true), and the CR does not depend on the specific $p_1>p_0$ (D false)."
-      ],
-      "commonMistake": "Claiming the UMP CR changes when $p_1$ changes within $(p_0,1)$.",
-      "spotItFast": "“For which $\\alpha$ does size-$\\alpha$ non-randomized test NOT exist?”, find $(c,\\gamma)$ for UMP Bin/Geom/Poi. Shortcut: Non-randomized size-$\\alpha$ discrete UMP exists iff $\\alpha$ matches an exact tail probability $P_{\\theta_0}(S\\ge k)$ or $P_{\\theta_0}(S\\le k)$; randomized UMP always exists for all $\\alpha\\in(0,1)$ in 1-param exponential families!",
-      "trapNote": "Computing left-tail instead of right-tail attainable values; forgetting randomized UMP always exists for $\\alpha\\in(0,1)$; right-tail error on Geometric."
-    },
-    {
-      "id": "testing-of-hypotheses-2027:Q61",
-      "unitId": "testing-of-hypotheses-2027",
-      "number": 61,
-      "label": "Q61",
+      "number": 31,
+      "label": "Q31",
       "module": "C",
       "patternId": "P12",
       "format": "MSQ",
@@ -2666,10 +1489,10 @@
       "trapNote": "Claiming NO two-sided UMP test ever exists; forgetting $\\frac{1}{n}$ in $\\theta_0-\\frac{1}{n}\\ln\\alpha$ (note $\\ln\\alpha<0$, so cutoff $>\\theta_0$!)."
     },
     {
-      "id": "testing-of-hypotheses-2027:Q62",
+      "id": "testing-of-hypotheses-2027:Q32",
       "unitId": "testing-of-hypotheses-2027",
-      "number": 62,
-      "label": "Q62",
+      "number": 32,
+      "label": "Q32",
       "module": "C",
       "patternId": "P12",
       "format": "NAT",
@@ -2698,10 +1521,10 @@
       "trapNote": "Claiming NO two-sided UMP test ever exists; forgetting $\\frac{1}{n}$ in $\\theta_0-\\frac{1}{n}\\ln\\alpha$ (note $\\ln\\alpha<0$, so cutoff $>\\theta_0$!)."
     },
     {
-      "id": "testing-of-hypotheses-2027:Q63",
+      "id": "testing-of-hypotheses-2027:Q33",
       "unitId": "testing-of-hypotheses-2027",
-      "number": 63,
-      "label": "Q63",
+      "number": 33,
+      "label": "Q33",
       "module": "C",
       "patternId": "P12",
       "format": "NAT",
@@ -2731,93 +1554,10 @@
       "trapNote": "Claiming NO two-sided UMP test ever exists; forgetting $\\frac{1}{n}$ in $\\theta_0-\\frac{1}{n}\\ln\\alpha$ (note $\\ln\\alpha<0$, so cutoff $>\\theta_0$!)."
     },
     {
-      "id": "testing-of-hypotheses-2027:Q64",
+      "id": "testing-of-hypotheses-2027:Q34",
       "unitId": "testing-of-hypotheses-2027",
-      "number": 64,
-      "label": "Q64",
-      "module": "C",
-      "patternId": "P12",
-      "format": "NAT",
-      "difficulty": "Exam-Standard",
-      "marks": 2,
-      "targetTimeMin": 1.5,
-      "isHybridTwist": false,
-      "syllabusTag": "JAM MS 2027 · Sec. 10",
-      "statement": "Let $X_1, X_2$ be a random sample from $U(-\\theta, \\theta)$, where $\\theta > 0$ is unknown. For testing $H_0: \\theta \\le 2$ against $H_1: \\theta > 2$, find the power of the UMP test of size $\\alpha = 0.19$ at $\\theta = 3$. *(Exact or round to 2 decimal places.)*",
-      "options": [],
-      "answer": {
-        "kind": "NAT",
-        "value": 0.64,
-        "tol": 0.01,
-        "min": 0.63,
-        "max": 0.65,
-        "display": "0.64",
-        "isExact": false
-      },
-      "solutionSteps": [
-        "Let $M = \\max\\{|X_1|, |X_2|\\}$.",
-        "Then $M/\\theta \\sim \\mathrm{Beta}(2,1)$, so $P_\\theta(M \\le c) = (c/\\theta)^2$.",
-        "Reject $M > c$; at $\\theta_0=2$, $1 - (c/2)^2 = 0.19 \\implies c = 1.8$.",
-        "At $\\theta=3$: power $= 1 - (1.8/3)^2 = 1 - 0.36 = 0.64$."
-      ],
-      "commonMistake": "Using $X_{(2)}$ instead of $\\max|X_i|$ for the symmetric uniform $U(-\\theta,\\theta)$.",
-      "spotItFast": "Two-sided $H_1:\\theta\\ne\\theta_0$ with $U(0,\\theta)$, shifted Exp, $U(-\\theta,\\theta)$, or MSQ on MP/UMP/Unbiased/UMPU. Shortcut: 1-param exp. family ($\\theta$-free support): 1-sided $\\implies$ UMP exists, 2-sided $\\implies$ UMP DNE. Exceptions: $U(0,\\theta)$ two-sided UMP $W=\\{X_{(n)}>\\theta_0\\text{ or }X_{(n)}\\le\\theta_0\\alpha^{1/n}\\}$; shifted $\\mathrm{Exp}(\\theta,1)$: $W=\\{X_{(1)}<\\theta_0\\text{ or }X_{(1)}\\ge\\theta_0-\\frac{1}{n}\\ln\\alpha\\}$. $U(-\\theta,\\theta)$ uses $M=\\max|X_i|$.",
-      "trapNote": "Claiming NO two-sided UMP test ever exists; forgetting $\\frac{1}{n}$ in $\\theta_0-\\frac{1}{n}\\ln\\alpha$ (note $\\ln\\alpha<0$, so cutoff $>\\theta_0$!)."
-    },
-    {
-      "id": "testing-of-hypotheses-2027:Q65",
-      "unitId": "testing-of-hypotheses-2027",
-      "number": 65,
-      "label": "Q65",
-      "module": "C",
-      "patternId": "P12",
-      "format": "MSQ",
-      "difficulty": "Exam-Standard",
-      "marks": 2,
-      "targetTimeMin": 1.5,
-      "isHybridTwist": false,
-      "syllabusTag": "JAM MS 2027 · Sec. 10",
-      "statement": "Fix a testing problem $H_0: \\theta = \\theta_0$ against $H_1: \\theta \\ne \\theta_0$ and size $\\alpha \\in (0,1)$. Which of the following statements is/are **TRUE**?",
-      "options": [
-        {
-          "id": "A",
-          "text": "Every UMP test of size $\\alpha$ is automatically unbiased of size $\\alpha$."
-        },
-        {
-          "id": "B",
-          "text": "Every unbiased test of size $\\alpha$ is automatically a UMP test of size $\\alpha$."
-        },
-        {
-          "id": "C",
-          "text": "If a UMP test of size $\\alpha$ exists, then it is also a UMPU test of size $\\alpha$."
-        },
-        {
-          "id": "D",
-          "text": "An UMPU test of size $\\alpha$ must be at least as powerful as every other level-$\\alpha$ **unbiased** test at every $\\theta \\ne \\theta_0$."
-        }
-      ],
-      "answer": {
-        "kind": "MSQ",
-        "correct": [
-          "A",
-          "C",
-          "D"
-        ]
-      },
-      "solutionSteps": [
-        "Comparing any UMP test against the trivial test $\\phi_0 \\equiv \\alpha$ gives $\\beta(\\theta) \\ge \\alpha\\;\\forall\\theta\\ne\\theta_0$, so UMP $\\implies$ unbiased (A true) and hence UMPU (C true).",
-        "(D) is the exact definition of UMPU (True).",
-        "(B) is false (an unbiased test need not maximize power)."
-      ],
-      "commonMistake": "Confusing “unbiased” with “UMP” (being unbiased is a minimum fairness floor, not optimality).",
-      "spotItFast": "Two-sided $H_1:\\theta\\ne\\theta_0$ with $U(0,\\theta)$, shifted Exp, $U(-\\theta,\\theta)$, or MSQ on MP/UMP/Unbiased/UMPU. Shortcut: 1-param exp. family ($\\theta$-free support): 1-sided $\\implies$ UMP exists, 2-sided $\\implies$ UMP DNE. Exceptions: $U(0,\\theta)$ two-sided UMP $W=\\{X_{(n)}>\\theta_0\\text{ or }X_{(n)}\\le\\theta_0\\alpha^{1/n}\\}$; shifted $\\mathrm{Exp}(\\theta,1)$: $W=\\{X_{(1)}<\\theta_0\\text{ or }X_{(1)}\\ge\\theta_0-\\frac{1}{n}\\ln\\alpha\\}$. $U(-\\theta,\\theta)$ uses $M=\\max|X_i|$.",
-      "trapNote": "Claiming NO two-sided UMP test ever exists; forgetting $\\frac{1}{n}$ in $\\theta_0-\\frac{1}{n}\\ln\\alpha$ (note $\\ln\\alpha<0$, so cutoff $>\\theta_0$!)."
-    },
-    {
-      "id": "testing-of-hypotheses-2027:Q66",
-      "unitId": "testing-of-hypotheses-2027",
-      "number": 66,
-      "label": "Q66",
+      "number": 34,
+      "label": "Q34",
       "module": "D",
       "patternId": "P13",
       "format": "NAT",
@@ -2847,10 +1587,10 @@
       "trapNote": "Picking a CI that *contains* $\\mu_0$ or has the wrong half-width $z_{\\alpha/2}\\sigma/\\sqrt{n}$; thinking one-sided $H_0:\\theta\\le 0$ LRT rejects two-sidedly."
     },
     {
-      "id": "testing-of-hypotheses-2027:Q67",
+      "id": "testing-of-hypotheses-2027:Q35",
       "unitId": "testing-of-hypotheses-2027",
-      "number": 67,
-      "label": "Q67",
+      "number": 35,
+      "label": "Q35",
       "module": "D",
       "patternId": "P13",
       "format": "MSQ",
@@ -2898,102 +1638,10 @@
       "trapNote": "Picking a CI that *contains* $\\mu_0$ or has the wrong half-width $z_{\\alpha/2}\\sigma/\\sqrt{n}$; thinking one-sided $H_0:\\theta\\le 0$ LRT rejects two-sidedly."
     },
     {
-      "id": "testing-of-hypotheses-2027:Q68",
+      "id": "testing-of-hypotheses-2027:Q36",
       "unitId": "testing-of-hypotheses-2027",
-      "number": 68,
-      "label": "Q68",
-      "module": "D",
-      "patternId": "P13",
-      "format": "MSQ",
-      "difficulty": "Exam-Standard",
-      "marks": 2,
-      "targetTimeMin": 1.5,
-      "isHybridTwist": false,
-      "syllabusTag": "JAM MS 2027 · Sec. 10",
-      "statement": "Let $X_1, \\dots, X_n$ be a random sample from $N(\\theta, 1)$, where $\\theta \\in \\mathbb{R}$ is unknown. Consider the LRT of size $\\alpha \\in (0,1)$ for testing $H_0: \\theta \\le 0$ against $H_1: \\theta > 0$, with power function $\\beta(\\theta)$. Which of the following statements is/are **TRUE**?",
-      "options": [
-        {
-          "id": "A",
-          "text": "The critical region is $\\left\\{\\mathbf{x} \\in \\mathbb{R}^n : \\sqrt{n}\\bar{x} > z_\\alpha\\right\\}$."
-        },
-        {
-          "id": "B",
-          "text": "$\\beta(\\theta) > \\beta(0)$ for all $\\theta > 0$."
-        },
-        {
-          "id": "C",
-          "text": "$\\beta(\\theta) < \\beta(0)$ for all $\\theta < 0$."
-        },
-        {
-          "id": "D",
-          "text": "The critical region is $\\left\\{\\mathbf{x} \\in \\mathbb{R}^n : \\sqrt{n}|\\bar{x}| > z_{\\alpha/2}\\right\\}$."
-        }
-      ],
-      "answer": {
-        "kind": "MSQ",
-        "correct": [
-          "A",
-          "B",
-          "C"
-        ]
-      },
-      "solutionSteps": [
-        "For one-sided $H_0:\\theta\\le 0$ vs $H_1:\\theta>0$, LRT reduces to right-tail $Z = \\sqrt{n}\\bar{X} > z_\\alpha$ (A true, D false).",
-        "Since $\\beta(\\theta) = 1 - \\Phi(z_\\alpha - \\sqrt{n}\\theta)$ is strictly increasing in $\\theta$, $\\beta(\\theta) > \\beta(0)$ for $\\theta>0$ and $\\beta(\\theta) < \\beta(0)$ for $\\theta<0$ (B, C true)."
-      ],
-      "commonMistake": "Writing a two-sided critical region $|Z| > z_{\\alpha/2}$ for a one-sided hypothesis.",
-      "spotItFast": "$N(\\theta,\\sigma_0^2)$ LRT power, symmetry MSQ, $Y_i=e^{X_i}$ transformed obs, “possible 95% CI consistent with rejection”. Shortcut: $\\lambda=\\exp\\!\\left(-\\frac{n(\\bar{x}-\\mu_0)^2}{2\\sigma^2}\\right)$; two-sided $|Z|>z_{\\alpha/2}$, one-sided matches $H_1$. Power curve symmetric: $\\beta(\\mu_0+\\delta)=\\beta(\\mu_0-\\delta)$ and $\\beta(\\mu_0+z_{\\alpha/2}\\sigma/\\sqrt{n})>0.5$. CI duality: reject $H_0:\\mu=\\mu_0 \\iff \\mu_0\\notin\\text{100(1-}\\alpha\\text{)\\% CI}$.",
-      "trapNote": "Picking a CI that *contains* $\\mu_0$ or has the wrong half-width $z_{\\alpha/2}\\sigma/\\sqrt{n}$; thinking one-sided $H_0:\\theta\\le 0$ LRT rejects two-sidedly."
-    },
-    {
-      "id": "testing-of-hypotheses-2027:Q69",
-      "unitId": "testing-of-hypotheses-2027",
-      "number": 69,
-      "label": "Q69",
-      "module": "D",
-      "patternId": "P13",
-      "format": "MCQ",
-      "difficulty": "Exam-Standard",
-      "marks": 2,
-      "targetTimeMin": 1.5,
-      "isHybridTwist": true,
-      "syllabusTag": "JAM MS 2027 · Sec. 10",
-      "statement": "Let $X_1, \\dots, X_n$ be a random sample from $N(\\theta, 1)$, where $\\theta \\in \\mathbb{R}$ is unknown. Instead of observing $X_1, \\dots, X_n$, we observe $Y_i = e^{2X_i}$ ($i = 1, \\dots, n$). For testing $H_0: \\theta = 3$ against $H_1: \\theta \\ne 3$, the rejection region of the LRT of size $\\alpha$ is of the form (for some $c_1 < c_2$):",
-      "options": [
-        {
-          "id": "A",
-          "text": "$\\sum_{i=1}^n Y_i \\le c_1$ or $\\sum_{i=1}^n Y_i \\ge c_2$"
-        },
-        {
-          "id": "B",
-          "text": "$c_1 \\le \\sum_{i=1}^n \\ln Y_i \\le c_2$"
-        },
-        {
-          "id": "C",
-          "text": "$\\sum_{i=1}^n \\ln Y_i \\le c_1$ or $\\sum_{i=1}^n \\ln Y_i \\ge c_2$"
-        },
-        {
-          "id": "D",
-          "text": "$c_1 \\le \\sum_{i=1}^n Y_i \\le c_2$"
-        }
-      ],
-      "answer": {
-        "kind": "MCQ",
-        "correct": "C"
-      },
-      "solutionSteps": [
-        "Recover $X_i = \\frac{1}{2}\\ln Y_i$.",
-        "The two-sided LRT rejects iff $|\\bar{X} - 3| > K \\iff \\sum X_i \\le c_1'$ or $\\sum X_i \\ge c_2' \\iff \\sum\\ln Y_i \\le c_1$ or $\\sum\\ln Y_i \\ge c_2$."
-      ],
-      "commonMistake": "Applying the Normal LRT directly to $\\sum Y_i$ instead of transforming back to $X_i = \\frac{1}{2}\\ln Y_i$.",
-      "spotItFast": "$N(\\theta,\\sigma_0^2)$ LRT power, symmetry MSQ, $Y_i=e^{X_i}$ transformed obs, “possible 95% CI consistent with rejection”. Shortcut: $\\lambda=\\exp\\!\\left(-\\frac{n(\\bar{x}-\\mu_0)^2}{2\\sigma^2}\\right)$; two-sided $|Z|>z_{\\alpha/2}$, one-sided matches $H_1$. Power curve symmetric: $\\beta(\\mu_0+\\delta)=\\beta(\\mu_0-\\delta)$ and $\\beta(\\mu_0+z_{\\alpha/2}\\sigma/\\sqrt{n})>0.5$. CI duality: reject $H_0:\\mu=\\mu_0 \\iff \\mu_0\\notin\\text{100(1-}\\alpha\\text{)\\% CI}$.",
-      "trapNote": "Picking a CI that *contains* $\\mu_0$ or has the wrong half-width $z_{\\alpha/2}\\sigma/\\sqrt{n}$; thinking one-sided $H_0:\\theta\\le 0$ LRT rejects two-sidedly."
-    },
-    {
-      "id": "testing-of-hypotheses-2027:Q70",
-      "unitId": "testing-of-hypotheses-2027",
-      "number": 70,
-      "label": "Q70",
+      "number": 36,
+      "label": "Q36",
       "module": "D",
       "patternId": "P13",
       "format": "MCQ",
@@ -3036,10 +1684,10 @@
       "trapNote": "Picking a CI that *contains* $\\mu_0$ or has the wrong half-width $z_{\\alpha/2}\\sigma/\\sqrt{n}$; thinking one-sided $H_0:\\theta\\le 0$ LRT rejects two-sidedly."
     },
     {
-      "id": "testing-of-hypotheses-2027:Q71",
+      "id": "testing-of-hypotheses-2027:Q37",
       "unitId": "testing-of-hypotheses-2027",
-      "number": 71,
-      "label": "Q71",
+      "number": 37,
+      "label": "Q37",
       "module": "D",
       "patternId": "P14",
       "format": "MCQ",
@@ -3081,10 +1729,10 @@
       "trapNote": "Dividing by $\\sqrt{n}$ instead of $\\sqrt{n-1}$ when $S$ uses divisor $n$; using $t_{n,\\alpha/2}$ instead of $t_{n-1,\\alpha/2}$; raising to $-(n-1)/2$ instead of $-n/2$ in $\\lambda$."
     },
     {
-      "id": "testing-of-hypotheses-2027:Q72",
+      "id": "testing-of-hypotheses-2027:Q38",
       "unitId": "testing-of-hypotheses-2027",
-      "number": 72,
-      "label": "Q72",
+      "number": 38,
+      "label": "Q38",
       "module": "D",
       "patternId": "P14",
       "format": "MSQ",
@@ -3130,130 +1778,10 @@
       "trapNote": "Dividing by $\\sqrt{n}$ instead of $\\sqrt{n-1}$ when $S$ uses divisor $n$; using $t_{n,\\alpha/2}$ instead of $t_{n-1,\\alpha/2}$; raising to $-(n-1)/2$ instead of $-n/2$ in $\\lambda$."
     },
     {
-      "id": "testing-of-hypotheses-2027:Q73",
+      "id": "testing-of-hypotheses-2027:Q39",
       "unitId": "testing-of-hypotheses-2027",
-      "number": 73,
-      "label": "Q73",
-      "module": "D",
-      "patternId": "P14",
-      "format": "MCQ",
-      "difficulty": "Core",
-      "marks": 1,
-      "targetTimeMin": 1.5,
-      "isHybridTwist": false,
-      "syllabusTag": "JAM MS 2027 · Sec. 10",
-      "statement": "Let $X_1, \\dots, X_{16}$ be a random sample from $N(\\mu, \\sigma^2)$, both unknown. Observed values are $\\bar{x} = 12.5$ and unbiased sample standard deviation $s = 4$. For testing $H_0: \\mu = 10$ against $H_1: \\mu > 10$, the observed LRT $t$-statistic is $t_{\\text{obs}}$, and using $t_{15,0.05} = 1.753$, $t_{15,0.01} = 2.602$:",
-      "options": [
-        {
-          "id": "A",
-          "text": "$t_{\\text{obs}} = 2.50$; reject $H_0$ at $\\alpha = 0.05$ and at $\\alpha = 0.01$."
-        },
-        {
-          "id": "B",
-          "text": "$t_{\\text{obs}} = 2.50$; fail to reject $H_0$ at $\\alpha = 0.05$."
-        },
-        {
-          "id": "C",
-          "text": "$t_{\\text{obs}} = 0.625$; fail to reject $H_0$ at $\\alpha = 0.05$."
-        },
-        {
-          "id": "D",
-          "text": "$t_{\\text{obs}} = 2.50$; reject $H_0$ at $\\alpha = 0.05$, fail to reject at $\\alpha = 0.01$."
-        }
-      ],
-      "answer": {
-        "kind": "MCQ",
-        "correct": "D"
-      },
-      "solutionSteps": [
-        "$t_{\\text{obs}} = \\frac{\\sqrt{16}(12.5 - 10)}{4} = \\frac{4(2.5)}{4} = 2.50$ ($\\mathrm{df}=15$).",
-        "Since $t_{15,0.05} = 1.753 < 2.50 < 2.602 = t_{15,0.01}$, reject at $\\alpha = 0.05$ but fail to reject at $\\alpha = 0.01$."
-      ],
-      "commonMistake": "Forgetting $\\sqrt{n} = 4$ in the numerator (giving $0.625$).",
-      "spotItFast": "Both $\\mu,\\sigma^2$ unknown, $S=\\sqrt{\\frac{1}{n}\\sum(X_i-\\bar{X})^2}$ (divisor $n$!), exact $\\lambda(\\mathbf{x}_{\\mathrm{obs}})$. Shortcut: Identity $\\sum(x_i-\\mu_0)^2=\\sum(x_i-\\bar{x})^2+n(\\bar{x}-\\mu_0)^2 \\implies \\lambda=\\left(1+\\frac{t^2}{n-1}\\right)^{-n/2}$. Since $S^2=\\frac{n-1}{n}s^2$, $\\frac{|\\bar{X}-\\mu_0|}{S}>\\frac{1}{\\sqrt{n-1}}t_{n-1,\\alpha/2}$!",
-      "trapNote": "Dividing by $\\sqrt{n}$ instead of $\\sqrt{n-1}$ when $S$ uses divisor $n$; using $t_{n,\\alpha/2}$ instead of $t_{n-1,\\alpha/2}$; raising to $-(n-1)/2$ instead of $-n/2$ in $\\lambda$."
-    },
-    {
-      "id": "testing-of-hypotheses-2027:Q74",
-      "unitId": "testing-of-hypotheses-2027",
-      "number": 74,
-      "label": "Q74",
-      "module": "D",
-      "patternId": "P14",
-      "format": "NAT",
-      "difficulty": "Trap-Heavy",
-      "marks": 2,
-      "targetTimeMin": 2,
-      "isHybridTwist": true,
-      "syllabusTag": "JAM MS 2027 · Sec. 10",
-      "statement": "Let $X_1, \\dots, X_6$ be a random sample from $N(\\mu, \\sigma^2)$, where both $\\mu$ and $\\sigma^2$ are unknown. Suppose the observed sample satisfies $\\bar{x} = 7$ and $\\sum_{i=1}^6 (x_i - \\bar{x})^2 = 24$. Compute the exact numerical value of the likelihood ratio statistic $\\lambda(\\mathbf{x}_{\\text{obs}}) = \\frac{\\sup_{\\Omega_0} L(\\mu,\\sigma^2)}{\\sup_{\\Omega} L(\\mu,\\sigma^2)}$ for testing $H_0: \\mu = 5$ against $H_1: \\mu \\ne 5$. *(Exact decimal.)*",
-      "options": [],
-      "answer": {
-        "kind": "NAT",
-        "value": 0.125,
-        "tol": 0.002,
-        "min": 0.123,
-        "max": 0.127,
-        "display": "0.125",
-        "isExact": false
-      },
-      "solutionSteps": [
-        "Use the identity $\\sum(x_i-5)^2 = \\sum(x_i-7)^2 + 6(7-5)^2 = 24 + 24 = 48$.",
-        "Thus $\\lambda = \\left(\\frac{\\sum(x_i-\\bar{x})^2}{\\sum(x_i-\\mu_0)^2}\\right)^{n/2} = \\left(\\frac{24}{48}\\right)^{6/2} = \\left(\\frac{1}{2}\\right)^3 = 0.125$."
-      ],
-      "commonMistake": "Raising $\\frac{1}{2}$ to power $(n-1)/2 = 2.5$ instead of $n/2 = 3$.",
-      "spotItFast": "Both $\\mu,\\sigma^2$ unknown, $S=\\sqrt{\\frac{1}{n}\\sum(X_i-\\bar{X})^2}$ (divisor $n$!), exact $\\lambda(\\mathbf{x}_{\\mathrm{obs}})$. Shortcut: Identity $\\sum(x_i-\\mu_0)^2=\\sum(x_i-\\bar{x})^2+n(\\bar{x}-\\mu_0)^2 \\implies \\lambda=\\left(1+\\frac{t^2}{n-1}\\right)^{-n/2}$. Since $S^2=\\frac{n-1}{n}s^2$, $\\frac{|\\bar{X}-\\mu_0|}{S}>\\frac{1}{\\sqrt{n-1}}t_{n-1,\\alpha/2}$!",
-      "trapNote": "Dividing by $\\sqrt{n}$ instead of $\\sqrt{n-1}$ when $S$ uses divisor $n$; using $t_{n,\\alpha/2}$ instead of $t_{n-1,\\alpha/2}$; raising to $-(n-1)/2$ instead of $-n/2$ in $\\lambda$."
-    },
-    {
-      "id": "testing-of-hypotheses-2027:Q75",
-      "unitId": "testing-of-hypotheses-2027",
-      "number": 75,
-      "label": "Q75",
-      "module": "D",
-      "patternId": "P14",
-      "format": "MCQ",
-      "difficulty": "Core",
-      "marks": 1,
-      "targetTimeMin": 1.5,
-      "isHybridTwist": false,
-      "syllabusTag": "JAM MS 2027 · Sec. 10",
-      "statement": "For any $n$ real numbers $x_1, \\dots, x_n$ with mean $\\bar{x}$ and any constant $a \\in \\mathbb{R}$, the identity $\\sum_{i=1}^n (x_i - a)^2 = \\sum_{i=1}^n (x_i - \\bar{x})^2 + n(\\bar{x} - a)^2$ directly yields the LRT statistic $\\lambda(\\mathbf{x})$ for $N(\\mu, \\sigma^2)$ (both unknown), $H_0: \\mu = \\mu_0$ vs $H_1: \\mu \\ne \\mu_0$, as:",
-      "options": [
-        {
-          "id": "A",
-          "text": "$\\left(1 + \\dfrac{n(\\bar{x} - \\mu_0)^2}{\\sum_{i=1}^n (x_i - \\bar{x})^2}\\right)^{-(n-1)/2}$"
-        },
-        {
-          "id": "B",
-          "text": "$\\left(1 + \\dfrac{(\\bar{x} - \\mu_0)^2}{s^2}\\right)^{-n/2}$"
-        },
-        {
-          "id": "C",
-          "text": "$\\left(1 + \\dfrac{n(\\bar{x} - \\mu_0)^2}{\\sum_{i=1}^n (x_i - \\bar{x})^2}\\right)^{-n/2}$"
-        },
-        {
-          "id": "D",
-          "text": "$\\left(1 + \\dfrac{(\\bar{x} - \\mu_0)^2}{\\sum_{i=1}^n (x_i - \\bar{x})^2}\\right)^{-n/2}$"
-        }
-      ],
-      "answer": {
-        "kind": "MCQ",
-        "correct": "C"
-      },
-      "solutionSteps": [
-        "$\\lambda = \\left(\\frac{\\sum(x_i-\\bar{x})^2}{\\sum(x_i-\\mu_0)^2}\\right)^{n/2} = \\left(1 + \\frac{n(\\bar{x}-\\mu_0)^2}{\\sum(x_i-\\bar{x})^2}\\right)^{-n/2}$.",
-        "Note that option (B) drops the factor $\\frac{n}{n-1}$ inside!"
-      ],
-      "commonMistake": "Mixing up $\\sum(x_i-\\bar{x})^2 = (n-1)s^2$ with $ns^2$ (option B) or exponent $-(n-1)/2$ (option A).",
-      "spotItFast": "Both $\\mu,\\sigma^2$ unknown, $S=\\sqrt{\\frac{1}{n}\\sum(X_i-\\bar{X})^2}$ (divisor $n$!), exact $\\lambda(\\mathbf{x}_{\\mathrm{obs}})$. Shortcut: Identity $\\sum(x_i-\\mu_0)^2=\\sum(x_i-\\bar{x})^2+n(\\bar{x}-\\mu_0)^2 \\implies \\lambda=\\left(1+\\frac{t^2}{n-1}\\right)^{-n/2}$. Since $S^2=\\frac{n-1}{n}s^2$, $\\frac{|\\bar{X}-\\mu_0|}{S}>\\frac{1}{\\sqrt{n-1}}t_{n-1,\\alpha/2}$!",
-      "trapNote": "Dividing by $\\sqrt{n}$ instead of $\\sqrt{n-1}$ when $S$ uses divisor $n$; using $t_{n,\\alpha/2}$ instead of $t_{n-1,\\alpha/2}$; raising to $-(n-1)/2$ instead of $-n/2$ in $\\lambda$."
-    },
-    {
-      "id": "testing-of-hypotheses-2027:Q76",
-      "unitId": "testing-of-hypotheses-2027",
-      "number": 76,
-      "label": "Q76",
+      "number": 39,
+      "label": "Q39",
       "module": "D",
       "patternId": "P15",
       "format": "MCQ",
@@ -3294,42 +1822,10 @@
       "trapNote": "Using equal-tailed $\\chi^2_{1-\\alpha/2},\\chi^2_{\\alpha/2}$ as exact LRT cutoffs; replacing exponent $n/2$ with $(n-1)/2$; mixing $\\mathrm{df}=n$ vs $n-1$."
     },
     {
-      "id": "testing-of-hypotheses-2027:Q77",
+      "id": "testing-of-hypotheses-2027:Q40",
       "unitId": "testing-of-hypotheses-2027",
-      "number": 77,
-      "label": "Q77",
-      "module": "D",
-      "patternId": "P15",
-      "format": "NAT",
-      "difficulty": "Core",
-      "marks": 1,
-      "targetTimeMin": 1.5,
-      "isHybridTwist": false,
-      "syllabusTag": "JAM MS 2027 · Sec. 10",
-      "statement": "Let $X_1, \\dots, X_{10}$ be a random sample from $N(\\mu, \\sigma^2)$, where both $\\mu$ and $\\sigma^2$ are unknown. Suppose $\\sum_{i=1}^{10} (x_i - \\bar{x})^2 = 54$. For testing $H_0: \\sigma^2 = 3$ against $H_1: \\sigma^2 > 3$, let $w_{\\text{obs}}$ be the observed value of the $\\chi^2$ LRT statistic and let $\\nu$ be its degrees of freedom under $H_0$. Find $w_{\\text{obs}} + \\nu$. *(Integer.)*",
-      "options": [],
-      "answer": {
-        "kind": "NAT",
-        "value": 27,
-        "tol": 0,
-        "min": 27,
-        "max": 27,
-        "display": "27",
-        "isExact": true
-      },
-      "solutionSteps": [
-        "Both $\\mu,\\sigma^2$ unknown, so $w_{\\text{obs}} = \\frac{\\sum(x_i-\\bar{x})^2}{\\sigma_0^2} = \\frac{54}{3} = 18$ with $\\nu = n - 1 = 9$ df.",
-        "Sum $= 18 + 9 = 27$."
-      ],
-      "commonMistake": "Reporting $\\nu = n = 10$ (only valid when $\\mu$ is known) instead of $9$.",
-      "spotItFast": "Normal $\\sigma^2$ LRT, exact two-sided $(c_1,c_2)$ conditions, numerical $\\lambda(\\mathbf{x})$, joint $H_0:\\mu=\\mu_0,\\sigma^2=\\sigma_0^2$. Shortcut: $\\mu$ known: $W_0=\\sum(X_i-\\mu)^2/\\sigma_0^2\\sim\\chi^2_n$. $\\mu$ unknown: $W=(n-1)s^2/\\sigma_0^2\\sim\\chi^2_{n-1}$. Two-sided LRT cutoffs $(0<c_1<n<c_2)$ satisfy $P(\\chi^2_{\\mathrm{df}}\\le c_1)+P(\\chi^2_{\\mathrm{df}}\\ge c_2)=\\alpha$ AND $c_1^{n/2}e^{-c_1/2}=c_2^{n/2}e^{-c_2/2}$ (exponent is **$n/2$** even when $\\mathrm{df}=n-1$!).",
-      "trapNote": "Using equal-tailed $\\chi^2_{1-\\alpha/2},\\chi^2_{\\alpha/2}$ as exact LRT cutoffs; replacing exponent $n/2$ with $(n-1)/2$; mixing $\\mathrm{df}=n$ vs $n-1$."
-    },
-    {
-      "id": "testing-of-hypotheses-2027:Q78",
-      "unitId": "testing-of-hypotheses-2027",
-      "number": 78,
-      "label": "Q78",
+      "number": 40,
+      "label": "Q40",
       "module": "D",
       "patternId": "P15",
       "format": "MSQ",
@@ -3373,120 +1869,10 @@
       "trapNote": "Using equal-tailed $\\chi^2_{1-\\alpha/2},\\chi^2_{\\alpha/2}$ as exact LRT cutoffs; replacing exponent $n/2$ with $(n-1)/2$; mixing $\\mathrm{df}=n$ vs $n-1$."
     },
     {
-      "id": "testing-of-hypotheses-2027:Q79",
+      "id": "testing-of-hypotheses-2027:Q41",
       "unitId": "testing-of-hypotheses-2027",
-      "number": 79,
-      "label": "Q79",
-      "module": "D",
-      "patternId": "P15",
-      "format": "NAT",
-      "difficulty": "Exam-Standard",
-      "marks": 2,
-      "targetTimeMin": 2,
-      "isHybridTwist": true,
-      "syllabusTag": "JAM MS 2027 · Sec. 10",
-      "statement": "Let $X_1, X_2, X_3, X_4$ be a random sample from $N(0, \\sigma^2)$, where $\\mu = 0$ is **known** and $\\sigma^2 > 0$ is unknown. Suppose $\\sum_{i=1}^4 x_i^2 = 8$. Find the exact numerical value of the likelihood ratio statistic $\\lambda(\\mathbf{x}_{\\text{obs}})$ for testing $H_0: \\sigma^2 = 1$ against $H_1: \\sigma^2 \\ne 1$. *(Round to 3 decimal places. Use $e^{-2} \\approx 0.1353$.)*",
-      "options": [],
-      "answer": {
-        "kind": "NAT",
-        "value": 0.541,
-        "tol": 0.002,
-        "min": 0.539,
-        "max": 0.543,
-        "display": "0.541",
-        "isExact": false
-      },
-      "solutionSteps": [
-        "Here $\\mu=0$ is known, $\\sigma_0^2=1$, and MLE $\\hat{\\sigma}_0^2 = \\frac{8}{4} = 2$.",
-        "Plug into $\\lambda = \\left(\\frac{\\hat{\\sigma}_0^2}{\\sigma_0^2}\\right)^{n/2}\\exp\\!\\left\\{-\\frac{n}{2}\\left(\\frac{\\hat{\\sigma}_0^2}{\\sigma_0^2}-1\\right)\\right\\} = 2^2 e^{-2(2-1)} = 4e^{-2} \\approx 4(0.1353) = 0.5412 \\approx 0.541$."
-      ],
-      "commonMistake": "Canceling the exponent completely (that only happens when $\\mu$ is estimated by $\\bar{x}$ and $\\sigma^2$ is maximized under both $\\Omega_0$ and $\\Omega$).",
-      "spotItFast": "Normal $\\sigma^2$ LRT, exact two-sided $(c_1,c_2)$ conditions, numerical $\\lambda(\\mathbf{x})$, joint $H_0:\\mu=\\mu_0,\\sigma^2=\\sigma_0^2$. Shortcut: $\\mu$ known: $W_0=\\sum(X_i-\\mu)^2/\\sigma_0^2\\sim\\chi^2_n$. $\\mu$ unknown: $W=(n-1)s^2/\\sigma_0^2\\sim\\chi^2_{n-1}$. Two-sided LRT cutoffs $(0<c_1<n<c_2)$ satisfy $P(\\chi^2_{\\mathrm{df}}\\le c_1)+P(\\chi^2_{\\mathrm{df}}\\ge c_2)=\\alpha$ AND $c_1^{n/2}e^{-c_1/2}=c_2^{n/2}e^{-c_2/2}$ (exponent is **$n/2$** even when $\\mathrm{df}=n-1$!).",
-      "trapNote": "Using equal-tailed $\\chi^2_{1-\\alpha/2},\\chi^2_{\\alpha/2}$ as exact LRT cutoffs; replacing exponent $n/2$ with $(n-1)/2$; mixing $\\mathrm{df}=n$ vs $n-1$."
-    },
-    {
-      "id": "testing-of-hypotheses-2027:Q80",
-      "unitId": "testing-of-hypotheses-2027",
-      "number": 80,
-      "label": "Q80",
-      "module": "D",
-      "patternId": "P15",
-      "format": "MCQ",
-      "difficulty": "Trap-Heavy",
-      "marks": 2,
-      "targetTimeMin": 2,
-      "isHybridTwist": true,
-      "syllabusTag": "JAM MS 2027 · Sec. 10",
-      "statement": "Let $X_1, \\dots, X_n$ be a random sample from $N(\\mu, \\sigma^2)$, with both $\\mu$ and $\\sigma^2$ unknown. Let $S^2 = \\frac{1}{n}\\sum_{i=1}^n (X_i - \\bar{X})^2$ and $s_0^2 = \\frac{1}{n}\\sum_{i=1}^n (X_i - \\mu_0)^2$. For testing the **joint simple** null $H_0: \\mu = \\mu_0,\\; \\sigma^2 = \\sigma_0^2$ against $H_1: (\\mu, \\sigma^2) \\ne (\\mu_0, \\sigma_0^2)$, the LRT statistic $\\lambda(\\mathbf{x})$ equals:",
-      "options": [
-        {
-          "id": "A",
-          "text": "$\\left(\\dfrac{S^2}{\\sigma_0^2}\\right)^{n/2} \\exp\\!\\left\\{-\\dfrac{n}{2}\\left(\\dfrac{s_0^2}{\\sigma_0^2} - 1\\right)\\right\\}$"
-        },
-        {
-          "id": "B",
-          "text": "$\\left(\\dfrac{S^2}{\\sigma_0^2}\\right)^{n/2} \\exp\\!\\left\\{-\\dfrac{n}{2}\\left(\\dfrac{S^2}{\\sigma_0^2} - 1\\right)\\right\\}$"
-        },
-        {
-          "id": "C",
-          "text": "$\\left(\\dfrac{s_0^2}{\\sigma_0^2}\\right)^{n/2} \\exp\\!\\left\\{-\\dfrac{n}{2}\\left(\\dfrac{s_0^2}{\\sigma_0^2} - 1\\right)\\right\\}$"
-        },
-        {
-          "id": "D",
-          "text": "$\\left(\\dfrac{S^2}{s_0^2}\\right)^{n/2}$"
-        }
-      ],
-      "answer": {
-        "kind": "MCQ",
-        "correct": "A"
-      },
-      "solutionSteps": [
-        "Under $\\Omega_0$: $L(\\mu_0,\\sigma_0^2) = (2\\pi\\sigma_0^2)^{-n/2}e^{-ns_0^2/(2\\sigma_0^2)}$.",
-        "Under $\\Omega$: $L(\\bar{x},S^2) = (2\\pi S^2)^{-n/2}e^{-n/2}$.",
-        "Taking the ratio gives $\\left(\\frac{S^2}{\\sigma_0^2}\\right)^{n/2}\\exp\\!\\left\\{-\\frac{n}{2}\\left(\\frac{s_0^2}{\\sigma_0^2}-1\\right)\\right\\}$."
-      ],
-      "commonMistake": "Replacing $s_0^2$ with $S^2$ inside the exponential (option B) — losing the $(\\bar{x}-\\mu_0)^2$ discrepancy!",
-      "spotItFast": "Normal $\\sigma^2$ LRT, exact two-sided $(c_1,c_2)$ conditions, numerical $\\lambda(\\mathbf{x})$, joint $H_0:\\mu=\\mu_0,\\sigma^2=\\sigma_0^2$. Shortcut: $\\mu$ known: $W_0=\\sum(X_i-\\mu)^2/\\sigma_0^2\\sim\\chi^2_n$. $\\mu$ unknown: $W=(n-1)s^2/\\sigma_0^2\\sim\\chi^2_{n-1}$. Two-sided LRT cutoffs $(0<c_1<n<c_2)$ satisfy $P(\\chi^2_{\\mathrm{df}}\\le c_1)+P(\\chi^2_{\\mathrm{df}}\\ge c_2)=\\alpha$ AND $c_1^{n/2}e^{-c_1/2}=c_2^{n/2}e^{-c_2/2}$ (exponent is **$n/2$** even when $\\mathrm{df}=n-1$!).",
-      "trapNote": "Using equal-tailed $\\chi^2_{1-\\alpha/2},\\chi^2_{\\alpha/2}$ as exact LRT cutoffs; replacing exponent $n/2$ with $(n-1)/2$; mixing $\\mathrm{df}=n$ vs $n-1$."
-    },
-    {
-      "id": "testing-of-hypotheses-2027:Q81",
-      "unitId": "testing-of-hypotheses-2027",
-      "number": 81,
-      "label": "Q81",
-      "module": "D",
-      "patternId": "P16",
-      "format": "NAT",
-      "difficulty": "Exam-Standard",
-      "marks": 2,
-      "targetTimeMin": 2,
-      "isHybridTwist": false,
-      "syllabusTag": "JAM MS 2027 · Sec. 10",
-      "statement": "Let $X_1, \\dots, X_9 \\stackrel{\\text{i.i.d.}}{\\sim} N(\\mu_1, 18)$ and $Y_1, \\dots, Y_{16} \\stackrel{\\text{i.i.d.}}{\\sim} N(\\mu_2, 32)$ be independent random samples. For testing $H_0: \\mu_1 = \\mu_2$ against $H_1: \\mu_1 > \\mu_2$, the size-$0.05$ LRT is used ($z_{0.05} = 1.645$). Find the power of this test when $\\mu_1 - \\mu_2 = 6$. *(Round to 3 decimal places. Use $\\Phi(1.355) \\approx 0.9123$.)*",
-      "options": [],
-      "answer": {
-        "kind": "NAT",
-        "value": 0.912,
-        "tol": 0.002,
-        "min": 0.91,
-        "max": 0.914,
-        "display": "0.912",
-        "isExact": false
-      },
-      "solutionSteps": [
-        "$\\mathrm{SE} = \\sqrt{\\frac{18}{9}+\\frac{32}{16}} = \\sqrt{4} = 2$.",
-        "Reject iff $\\bar{X}-\\bar{Y} > 1.645(2) = 3.29$.",
-        "At $\\mu_1-\\mu_2 = 6$: power $= P\\!\\left(Z > \\frac{3.29-6}{2}\\right) = P(Z > -1.355) = \\Phi(1.355) \\approx 0.9123 \\approx 0.912$."
-      ],
-      "commonMistake": "Subtracting variances or taking $\\sqrt{18}/9$ instead of $\\sqrt{18/9}$.",
-      "spotItFast": "Two independent Normal samples, pooled $s_p^2$, $s_X^2/s_Y^2$ critical region, ratio $r_0$. Shortcut: Equal unknown $\\sigma^2$: $T=\\frac{(\\bar{X}-\\bar{Y})-\\delta_0}{s_p\\sqrt{1/n+1/m}}\\sim t_{n+m-2}$. Variances ($\\mu_1,\\mu_2$ unknown): $F=\\frac{s_X^2}{s_Y^2}\\sim F_{n-1,m-1}$ ($\\mu_1,\\mu_2$ known: $F_{n,m}$). Divide by $r_0$ for $\\sigma_1^2/\\sigma_2^2=r_0$; $F_{\\nu_1,\\nu_2,1-\\gamma}=1/F_{\\nu_2,\\nu_1,\\gamma}$.",
-      "trapNote": "Swapping numerator/denominator df; double-multiplying given SS by $(n-1)$; forgetting to divide $F$ by $r_0$."
-    },
-    {
-      "id": "testing-of-hypotheses-2027:Q82",
-      "unitId": "testing-of-hypotheses-2027",
-      "number": 82,
-      "label": "Q82",
+      "number": 41,
+      "label": "Q41",
       "module": "D",
       "patternId": "P16",
       "format": "NAT",
@@ -3516,10 +1902,10 @@
       "trapNote": "Swapping numerator/denominator df; double-multiplying given SS by $(n-1)$; forgetting to divide $F$ by $r_0$."
     },
     {
-      "id": "testing-of-hypotheses-2027:Q83",
+      "id": "testing-of-hypotheses-2027:Q42",
       "unitId": "testing-of-hypotheses-2027",
-      "number": 83,
-      "label": "Q83",
+      "number": 42,
+      "label": "Q42",
       "module": "D",
       "patternId": "P16",
       "format": "MSQ",
@@ -3565,89 +1951,10 @@
       "trapNote": "Swapping numerator/denominator df; double-multiplying given SS by $(n-1)$; forgetting to divide $F$ by $r_0$."
     },
     {
-      "id": "testing-of-hypotheses-2027:Q84",
+      "id": "testing-of-hypotheses-2027:Q43",
       "unitId": "testing-of-hypotheses-2027",
-      "number": 84,
-      "label": "Q84",
-      "module": "D",
-      "patternId": "P16",
-      "format": "NAT",
-      "difficulty": "Trap-Heavy",
-      "marks": 2,
-      "targetTimeMin": 1.5,
-      "isHybridTwist": true,
-      "syllabusTag": "JAM MS 2027 · Sec. 10",
-      "statement": "Independent random samples $X_1, \\dots, X_7 \\stackrel{\\text{i.i.d.}}{\\sim} N(\\mu_1, \\sigma_1^2)$ and $Y_1, \\dots, Y_9 \\stackrel{\\text{i.i.d.}}{\\sim} N(\\mu_2, \\sigma_2^2)$ (all four parameters unknown) yield $s_X^2 = 30$ and $s_Y^2 = 5$. For testing $H_0: \\sigma_1^2/\\sigma_2^2 \\le 2$ against $H_1: \\sigma_1^2/\\sigma_2^2 > 2$, compute the observed value of the exact $F_{6,8}$ test statistic under the null boundary $\\sigma_1^2/\\sigma_2^2 = 2$. *(Exact decimal.)*",
-      "options": [],
-      "answer": {
-        "kind": "NAT",
-        "value": 3,
-        "tol": 0.02,
-        "min": 2.98,
-        "max": 3.02,
-        "display": "3.0",
-        "isExact": false
-      },
-      "solutionSteps": [
-        "For testing $\\sigma_1^2/\\sigma_2^2 = r_0 = 2$ (both means unknown), divide $s_X^2/s_Y^2$ by $r_0$: $F_{\\text{obs}} = \\frac{s_X^2/s_Y^2}{r_0} = \\frac{30/5}{2} = 3.0 \\sim F_{6,8}$."
-      ],
-      "commonMistake": "Forgetting to divide $s_X^2/s_Y^2 = 6$ by the null ratio $r_0 = 2$.",
-      "spotItFast": "Two independent Normal samples, pooled $s_p^2$, $s_X^2/s_Y^2$ critical region, ratio $r_0$. Shortcut: Equal unknown $\\sigma^2$: $T=\\frac{(\\bar{X}-\\bar{Y})-\\delta_0}{s_p\\sqrt{1/n+1/m}}\\sim t_{n+m-2}$. Variances ($\\mu_1,\\mu_2$ unknown): $F=\\frac{s_X^2}{s_Y^2}\\sim F_{n-1,m-1}$ ($\\mu_1,\\mu_2$ known: $F_{n,m}$). Divide by $r_0$ for $\\sigma_1^2/\\sigma_2^2=r_0$; $F_{\\nu_1,\\nu_2,1-\\gamma}=1/F_{\\nu_2,\\nu_1,\\gamma}$.",
-      "trapNote": "Swapping numerator/denominator df; double-multiplying given SS by $(n-1)$; forgetting to divide $F$ by $r_0$."
-    },
-    {
-      "id": "testing-of-hypotheses-2027:Q85",
-      "unitId": "testing-of-hypotheses-2027",
-      "number": 85,
-      "label": "Q85",
-      "module": "D",
-      "patternId": "P16",
-      "format": "MSQ",
-      "difficulty": "Exam-Standard",
-      "marks": 2,
-      "targetTimeMin": 1.5,
-      "isHybridTwist": false,
-      "syllabusTag": "JAM MS 2027 · Sec. 10",
-      "statement": "Let $X_1, \\dots, X_{10} \\stackrel{\\text{i.i.d.}}{\\sim} N(\\mu_1, \\sigma^2)$ and $Y_1, \\dots, Y_{12} \\stackrel{\\text{i.i.d.}}{\\sim} N(\\mu_2, \\sigma^2)$ be independent samples with unknown common $\\sigma^2 > 0$. For testing $H_0: \\mu_1 - \\mu_2 = \\delta_0$ against $H_1: \\mu_1 - \\mu_2 < \\delta_0$ at size $\\alpha \\in (0,1)$, which of the following statements is/are **TRUE**?",
-      "options": [
-        {
-          "id": "A",
-          "text": "The pooled variance is $s_p^2 = \\frac{9s_X^2 + 11s_Y^2}{20}$, and the null distribution of the LRT $T$-statistic is $t_{20}$."
-        },
-        {
-          "id": "B",
-          "text": "The rejection region is $T < -t_{20,\\alpha}$."
-        },
-        {
-          "id": "C",
-          "text": "If $s_X^2$ and $s_Y^2$ are replaced by the equal-weight average $(s_X^2 + s_Y^2)/2$, the statistic still follows $t_{20}$ exactly."
-        },
-        {
-          "id": "D",
-          "text": "The rejection region matches the inequality direction of $H_1$ (left tail)."
-        }
-      ],
-      "answer": {
-        "kind": "MSQ",
-        "correct": [
-          "A",
-          "B",
-          "D"
-        ]
-      },
-      "solutionSteps": [
-        "$\\mathrm{df} = 10+12-2 = 20$ with unequal-size weights $9$ and $11$ in $s_p^2$ (A true; C false since $n\\ne m$).",
-        "Left-tail $H_1: \\mu_1-\\mu_2 < \\delta_0$ gives $T < -t_{20,\\alpha}$ (B, D true)."
-      ],
-      "commonMistake": "Using unweighted $(s_X^2+s_Y^2)/2$ when $n \\ne m$.",
-      "spotItFast": "Two independent Normal samples, pooled $s_p^2$, $s_X^2/s_Y^2$ critical region, ratio $r_0$. Shortcut: Equal unknown $\\sigma^2$: $T=\\frac{(\\bar{X}-\\bar{Y})-\\delta_0}{s_p\\sqrt{1/n+1/m}}\\sim t_{n+m-2}$. Variances ($\\mu_1,\\mu_2$ unknown): $F=\\frac{s_X^2}{s_Y^2}\\sim F_{n-1,m-1}$ ($\\mu_1,\\mu_2$ known: $F_{n,m}$). Divide by $r_0$ for $\\sigma_1^2/\\sigma_2^2=r_0$; $F_{\\nu_1,\\nu_2,1-\\gamma}=1/F_{\\nu_2,\\nu_1,\\gamma}$.",
-      "trapNote": "Swapping numerator/denominator df; double-multiplying given SS by $(n-1)$; forgetting to divide $F$ by $r_0$."
-    },
-    {
-      "id": "testing-of-hypotheses-2027:Q86",
-      "unitId": "testing-of-hypotheses-2027",
-      "number": 86,
-      "label": "Q86",
+      "number": 43,
+      "label": "Q43",
       "module": "E",
       "patternId": "P17",
       "format": "NAT",
@@ -3676,74 +1983,10 @@
       "trapNote": "Forgetting to multiply by $2$ in two-sided $Z/t$; calling $p$-value $P(H_0\\text{ true}\\mid\\text{data})$; choosing tail by sign of $t_0$ instead of $H_1$."
     },
     {
-      "id": "testing-of-hypotheses-2027:Q87",
+      "id": "testing-of-hypotheses-2027:Q44",
       "unitId": "testing-of-hypotheses-2027",
-      "number": 87,
-      "label": "Q87",
-      "module": "E",
-      "patternId": "P17",
-      "format": "NAT",
-      "difficulty": "Core",
-      "marks": 1,
-      "targetTimeMin": 1.5,
-      "isHybridTwist": false,
-      "syllabusTag": "JAM MS 2027 · Sec. 10",
-      "statement": "Let $X_1, \\dots, X_9$ be a random sample from $N(\\mu, \\sigma^2)$, both unknown. Observed values are $\\bar{x} = 12$ and unbiased sample variance $s^2 = 2.25$. For testing $H_0: \\mu = 10.8$ against $H_1: \\mu > 10.8$, find the $p$-value of the LRT. *(Round to 3 decimal places. Use $P(t_8 > 2.4) \\approx 0.0216$.)*",
-      "options": [],
-      "answer": {
-        "kind": "NAT",
-        "value": 0.022,
-        "tol": 0.002,
-        "min": 0.02,
-        "max": 0.023,
-        "display": "0.022",
-        "isExact": false
-      },
-      "solutionSteps": [
-        "$t_{\\text{obs}} = \\frac{3(12 - 10.8)}{\\sqrt{2.25}} = \\frac{3.6}{1.5} = 2.4$ ($\\mathrm{df}=8$).",
-        "Right-tail $H_1:\\mu>10.8 \\implies p = P(t_8 > 2.4) \\approx 0.0216 \\approx 0.022$."
-      ],
-      "commonMistake": "Doubling $0.0216$ even though $H_1$ is one-sided ($\\mu > 10.8$).",
-      "spotItFast": "Normal $Z, t, \\chi^2_2$ observed sample, “$p$-value is...”, MSQ on $p$-value interpretation. Shortcut: $p=P_{H_0}(\\text{at least as extreme as obs})$. Symmetric two-sided: $2P_{H_0}(T\\ge |t_0|)$. Under continuous simple $H_0$, $p$-value $\\sim U(0,1)$. Decision: reject iff $p\\le\\alpha$. For $\\chi^2_2$: $P(\\chi^2_2\\ge w)=e^{-w/2}$.",
-      "trapNote": "Forgetting to multiply by $2$ in two-sided $Z/t$; calling $p$-value $P(H_0\\text{ true}\\mid\\text{data})$; choosing tail by sign of $t_0$ instead of $H_1$."
-    },
-    {
-      "id": "testing-of-hypotheses-2027:Q88",
-      "unitId": "testing-of-hypotheses-2027",
-      "number": 88,
-      "label": "Q88",
-      "module": "E",
-      "patternId": "P17",
-      "format": "NAT",
-      "difficulty": "Exam-Standard",
-      "marks": 2,
-      "targetTimeMin": 1.5,
-      "isHybridTwist": true,
-      "syllabusTag": "JAM MS 2027 · Sec. 10",
-      "statement": "Let $X_1, X_2$ be a random sample from $N(3, \\sigma^2)$, where $\\mu = 3$ is **known** and $\\sigma^2 > 0$ is unknown. Observed values are $x_1 = 1$ and $x_2 = 5$. For testing $H_0: \\sigma^2 \\le 1$ against $H_1: \\sigma^2 > 1$, find the $p$-value of the LRT. *(Round to 4 decimal places. Use $e^{-4} \\approx 0.0183$.)*",
-      "options": [],
-      "answer": {
-        "kind": "NAT",
-        "value": 0.0183,
-        "tol": 0.0003,
-        "min": 0.018,
-        "max": 0.0186,
-        "display": "0.0183",
-        "isExact": false
-      },
-      "solutionSteps": [
-        "Known $\\mu=3, n=2$: $W_0 = \\frac{(1-3)^2 + (5-3)^2}{1} = 8 \\sim \\chi^2_2 = \\mathrm{Exp}(\\text{rate}=1/2)$.",
-        "Right-tail $p = P(\\chi^2_2 \\ge 8) = e^{-8/2} = e^{-4} \\approx 0.0183$."
-      ],
-      "commonMistake": "Using $\\mathrm{df}=n-1=1$ instead of $n=2$ when $\\mu=3$ is known.",
-      "spotItFast": "Normal $Z, t, \\chi^2_2$ observed sample, “$p$-value is...”, MSQ on $p$-value interpretation. Shortcut: $p=P_{H_0}(\\text{at least as extreme as obs})$. Symmetric two-sided: $2P_{H_0}(T\\ge |t_0|)$. Under continuous simple $H_0$, $p$-value $\\sim U(0,1)$. Decision: reject iff $p\\le\\alpha$. For $\\chi^2_2$: $P(\\chi^2_2\\ge w)=e^{-w/2}$.",
-      "trapNote": "Forgetting to multiply by $2$ in two-sided $Z/t$; calling $p$-value $P(H_0\\text{ true}\\mid\\text{data})$; choosing tail by sign of $t_0$ instead of $H_1$."
-    },
-    {
-      "id": "testing-of-hypotheses-2027:Q89",
-      "unitId": "testing-of-hypotheses-2027",
-      "number": 89,
-      "label": "Q89",
+      "number": 44,
+      "label": "Q44",
       "module": "E",
       "patternId": "P17",
       "format": "MSQ",
@@ -3788,10 +2031,10 @@
       "trapNote": "Forgetting to multiply by $2$ in two-sided $Z/t$; calling $p$-value $P(H_0\\text{ true}\\mid\\text{data})$; choosing tail by sign of $t_0$ instead of $H_1$."
     },
     {
-      "id": "testing-of-hypotheses-2027:Q90",
+      "id": "testing-of-hypotheses-2027:Q45",
       "unitId": "testing-of-hypotheses-2027",
-      "number": 90,
-      "label": "Q90",
+      "number": 45,
+      "label": "Q45",
       "module": "E",
       "patternId": "P17",
       "format": "MCQ",
@@ -3804,11 +2047,11 @@
       "options": [
         {
           "id": "A",
-          "text": "$p_L < p_2 < p_R$"
+          "text": "$p_2 < p_L < p_R$"
         },
         {
           "id": "B",
-          "text": "$p_2 < p_L < p_R$"
+          "text": "$p_L < p_2 < p_R$"
         },
         {
           "id": "C",
@@ -3821,7 +2064,7 @@
       ],
       "answer": {
         "kind": "MCQ",
-        "correct": "A"
+        "correct": "B"
       },
       "solutionSteps": [
         "With $z_{\\text{obs}} = -1.8$: $p_L = \\Phi(-1.8) \\approx 0.036$; $p_2 = 2\\Phi(-1.8) \\approx 0.072$; $p_R = 1 - \\Phi(-1.8) \\approx 0.964$.",
@@ -3832,10 +2075,10 @@
       "trapNote": "Forgetting to multiply by $2$ in two-sided $Z/t$; calling $p$-value $P(H_0\\text{ true}\\mid\\text{data})$; choosing tail by sign of $t_0$ instead of $H_1$."
     },
     {
-      "id": "testing-of-hypotheses-2027:Q91",
+      "id": "testing-of-hypotheses-2027:Q46",
       "unitId": "testing-of-hypotheses-2027",
-      "number": 91,
-      "label": "Q91",
+      "number": 46,
+      "label": "Q46",
       "module": "E",
       "patternId": "P18",
       "format": "NAT",
@@ -3865,43 +2108,10 @@
       "trapNote": "Using strict $>$ instead of $\\ge$ on discrete RVs; flipping $p$-value tail based on $\\theta_1>\\theta_0$ instead of $g(\\theta)$; forgetting $1-c+c\\ln c$ region limit $u_2\\ge c$."
     },
     {
-      "id": "testing-of-hypotheses-2027:Q92",
+      "id": "testing-of-hypotheses-2027:Q47",
       "unitId": "testing-of-hypotheses-2027",
-      "number": 92,
-      "label": "Q92",
-      "module": "E",
-      "patternId": "P18",
-      "format": "NAT",
-      "difficulty": "Exam-Standard",
-      "marks": 2,
-      "targetTimeMin": 2,
-      "isHybridTwist": false,
-      "syllabusTag": "JAM MS 2027 · Sec. 10",
-      "statement": "Let $X_1, X_2$ be a random sample from an Exponential distribution with **mean** $\\beta$ ($f(x;\\beta) = \\frac{1}{\\beta}e^{-x/\\beta}$, $x > 0$). For testing $H_0: \\beta = 2$ against $H_1: \\beta < 2$, consider the test that rejects $H_0$ for small values of $W = \\frac{X_1 + X_2}{2}$. If $x_1 = 0.4$ and $x_2 = 1.6$ are observed, find the $p$-value. *(Round to 3 decimal places. Use $e^{-1} \\approx 0.3679$.)*",
-      "options": [],
-      "answer": {
-        "kind": "NAT",
-        "value": 0.264,
-        "tol": 0.002,
-        "min": 0.262,
-        "max": 0.266,
-        "display": "0.264",
-        "isExact": false
-      },
-      "solutionSteps": [
-        "Observed $w_0 = 1.0$, i.e. $x_1+x_2 = 2.0$.",
-        "Under $H_0$ ($\\beta=2$), $S = \\frac{X_1+X_2}{2} \\sim \\mathrm{Gamma}(2,1)$ (equivalently $Q = X_1+X_2\\sim\\chi^2_4$).",
-        "Left tail: $p = P(S \\le 1) = \\int_0^1 s e^{-s}\\,ds = 1 - 2e^{-1} \\approx 1 - 0.7358 = 0.2642 \\approx 0.264$."
-      ],
-      "commonMistake": "Computing the right tail $P(S\\ge 1) = 2e^{-1} \\approx 0.736$ instead of the left tail.",
-      "spotItFast": "$n=2$ Beta/Pareto/$(1-x)^{\\theta-1}$ MP $p$-value, Exp $\\mathrm{Gamma}(2,1)$ $p$-value, Bin/Geom/Poi/$U(0,\\theta)$ $p$-value. Shortcut: Use **exact same inequality** as CR! For $f=C[g(\\theta)]^\\alpha b(x)e^{-g(\\theta)h(x)}$: $g\\uparrow\\implies P_{H_0}(Q\\le q_0)$; $g\\downarrow\\implies P_{H_0}(Q\\ge q_0)$. Unit square: $P(U_1U_2\\ge c)=1-c+c\\ln c$. Discrete: keep **inclusive** $\\ge/\\le$!",
-      "trapNote": "Using strict $>$ instead of $\\ge$ on discrete RVs; flipping $p$-value tail based on $\\theta_1>\\theta_0$ instead of $g(\\theta)$; forgetting $1-c+c\\ln c$ region limit $u_2\\ge c$."
-    },
-    {
-      "id": "testing-of-hypotheses-2027:Q93",
-      "unitId": "testing-of-hypotheses-2027",
-      "number": 93,
-      "label": "Q93",
+      "number": 47,
+      "label": "Q47",
       "module": "E",
       "patternId": "P18",
       "format": "MCQ",
@@ -3943,41 +2153,10 @@
       "trapNote": "Using strict $>$ instead of $\\ge$ on discrete RVs; flipping $p$-value tail based on $\\theta_1>\\theta_0$ instead of $g(\\theta)$; forgetting $1-c+c\\ln c$ region limit $u_2\\ge c$."
     },
     {
-      "id": "testing-of-hypotheses-2027:Q94",
+      "id": "testing-of-hypotheses-2027:Q48",
       "unitId": "testing-of-hypotheses-2027",
-      "number": 94,
-      "label": "Q94",
-      "module": "E",
-      "patternId": "P18",
-      "format": "NAT",
-      "difficulty": "Core",
-      "marks": 1,
-      "targetTimeMin": 1.5,
-      "isHybridTwist": false,
-      "syllabusTag": "JAM MS 2027 · Sec. 10",
-      "statement": "Let $X \\sim \\mathrm{Binomial}(5, p)$. To test $H_0: p = 1/2$ against $H_1: p > 1/2$, the observed value is $x = 4$. Find the exact $p$-value of the UMP test. *(Round to 4 decimal places.)*",
-      "options": [],
-      "answer": {
-        "kind": "NAT",
-        "value": 0.1875,
-        "tol": 0.0005,
-        "min": 0.187,
-        "max": 0.188,
-        "display": "0.1875",
-        "isExact": false
-      },
-      "solutionSteps": [
-        "Right tail **inclusive**: $p = P_{p=0.5}(X \\ge 4) = \\frac{\\binom{5}{4}+\\binom{5}{5}}{32} = \\frac{5+1}{32} = \\frac{6}{32} = \\frac{3}{16} = 0.1875$."
-      ],
-      "commonMistake": "Using strict inequality $P(X > 4) = 1/32 = 0.03125$ on a discrete distribution.",
-      "spotItFast": "$n=2$ Beta/Pareto/$(1-x)^{\\theta-1}$ MP $p$-value, Exp $\\mathrm{Gamma}(2,1)$ $p$-value, Bin/Geom/Poi/$U(0,\\theta)$ $p$-value. Shortcut: Use **exact same inequality** as CR! For $f=C[g(\\theta)]^\\alpha b(x)e^{-g(\\theta)h(x)}$: $g\\uparrow\\implies P_{H_0}(Q\\le q_0)$; $g\\downarrow\\implies P_{H_0}(Q\\ge q_0)$. Unit square: $P(U_1U_2\\ge c)=1-c+c\\ln c$. Discrete: keep **inclusive** $\\ge/\\le$!",
-      "trapNote": "Using strict $>$ instead of $\\ge$ on discrete RVs; flipping $p$-value tail based on $\\theta_1>\\theta_0$ instead of $g(\\theta)$; forgetting $1-c+c\\ln c$ region limit $u_2\\ge c$."
-    },
-    {
-      "id": "testing-of-hypotheses-2027:Q95",
-      "unitId": "testing-of-hypotheses-2027",
-      "number": 95,
-      "label": "Q95",
+      "number": 48,
+      "label": "Q48",
       "module": "E",
       "patternId": "P18",
       "format": "NAT",
@@ -4001,38 +2180,6 @@
         "In $\\mathrm{Geometric}(p)$, $c(p)=\\ln(1-p)$ **decreases** in $p$, so $H_1: p>1/2$ rejects for **small** $X$ (left tail inclusive!): $p = P_{p=0.5}(X \\le 2) = \\frac{1}{2} + \\frac{1}{4} = 0.75$."
       ],
       "commonMistake": "Computing $P(X\\ge 2) = 0.5$ (wrong tail!) or strict $P(X<2) = 0.5$.",
-      "spotItFast": "$n=2$ Beta/Pareto/$(1-x)^{\\theta-1}$ MP $p$-value, Exp $\\mathrm{Gamma}(2,1)$ $p$-value, Bin/Geom/Poi/$U(0,\\theta)$ $p$-value. Shortcut: Use **exact same inequality** as CR! For $f=C[g(\\theta)]^\\alpha b(x)e^{-g(\\theta)h(x)}$: $g\\uparrow\\implies P_{H_0}(Q\\le q_0)$; $g\\downarrow\\implies P_{H_0}(Q\\ge q_0)$. Unit square: $P(U_1U_2\\ge c)=1-c+c\\ln c$. Discrete: keep **inclusive** $\\ge/\\le$!",
-      "trapNote": "Using strict $>$ instead of $\\ge$ on discrete RVs; flipping $p$-value tail based on $\\theta_1>\\theta_0$ instead of $g(\\theta)$; forgetting $1-c+c\\ln c$ region limit $u_2\\ge c$."
-    },
-    {
-      "id": "testing-of-hypotheses-2027:Q96",
-      "unitId": "testing-of-hypotheses-2027",
-      "number": 96,
-      "label": "Q96",
-      "module": "E",
-      "patternId": "P18",
-      "format": "NAT",
-      "difficulty": "Exam-Standard",
-      "marks": 2,
-      "targetTimeMin": 1.5,
-      "isHybridTwist": true,
-      "syllabusTag": "JAM MS 2027 · Sec. 10",
-      "statement": "Let $X_1, X_2, X_3$ be a random sample from $U(0, \\theta)$, where $\\theta > 0$. For testing $H_0: \\theta = 4$ against $H_1: \\theta < 4$, the UMP test rejects $H_0$ for small values of $X_{(3)} = \\max\\{X_1, X_2, X_3\\}$. If the observed sample is $(1.2, 2.0, 0.7)$, find the exact $p$-value. *(Exact decimal.)*",
-      "options": [],
-      "answer": {
-        "kind": "NAT",
-        "value": 0.125,
-        "tol": 0.002,
-        "min": 0.123,
-        "max": 0.127,
-        "display": "0.125",
-        "isExact": false
-      },
-      "solutionSteps": [
-        "Observed $x_{(3)} = \\max\\{1.2, 2.0, 0.7\\} = 2.0$.",
-        "Under $H_0$ ($\\theta=4$), left-tail $p$-value $= P(X_{(3)} \\le 2 \\mid \\theta=4) = \\left(\\frac{2}{4}\\right)^3 = \\frac{1}{8} = 0.125$."
-      ],
-      "commonMistake": "Using the right tail $1 - 0.125 = 0.875$ instead of the left tail matching $H_1: \\theta < 4$.",
       "spotItFast": "$n=2$ Beta/Pareto/$(1-x)^{\\theta-1}$ MP $p$-value, Exp $\\mathrm{Gamma}(2,1)$ $p$-value, Bin/Geom/Poi/$U(0,\\theta)$ $p$-value. Shortcut: Use **exact same inequality** as CR! For $f=C[g(\\theta)]^\\alpha b(x)e^{-g(\\theta)h(x)}$: $g\\uparrow\\implies P_{H_0}(Q\\le q_0)$; $g\\downarrow\\implies P_{H_0}(Q\\ge q_0)$. Unit square: $P(U_1U_2\\ge c)=1-c+c\\ln c$. Discrete: keep **inclusive** $\\ge/\\le$!",
       "trapNote": "Using strict $>$ instead of $\\ge$ on discrete RVs; flipping $p$-value tail based on $\\theta_1>\\theta_0$ instead of $g(\\theta)$; forgetting $1-c+c\\ln c$ region limit $u_2\\ge c$."
     }

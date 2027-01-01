@@ -108,8 +108,9 @@ export const TimedMockView: React.FC<TimedMockViewProps> = ({
   const [shuffleFull, setShuffleFull] = useState<boolean>(false);
   const [negativeMarking, setNegativeMarking] = useState<boolean>(defaultNegativeMarking);
 
-  const [full60Min, setFull60Min] = useState<number>(120);
-  const [quick30Min, setQuick30Min] = useState<number>(60);
+  const isCompact = problems.length < 60;
+  const [full60Min, setFull60Min] = useState<number>(isCompact ? 45 : 120);
+  const [quick30Min, setQuick30Min] = useState<number>(isCompact ? 30 : 60);
   const [moduleId, setModuleId] = useState<string>(modules[0]?.id ?? 'A');
   const [moduleMin, setModuleMin] = useState<number>(() =>
     getRecommendedModuleDurationMin(problems, modules[0]?.id ?? 'A'),
@@ -262,26 +263,30 @@ export const TimedMockView: React.FC<TimedMockViewProps> = ({
           <article className="mock-sprint-card">
             <div className="mock-sprint-head">
               <div>
-                <h4>Full JAM-Style Paper (60 Qs)</h4>
-                <p className="muted-note">30 MCQ · 10 MSQ · 20 NAT sampled across the set</p>
+                <h4>{isCompact ? 'Half-Set Exam Sprint (24 Qs)' : 'Full JAM-Style Paper (60 Qs)'}</h4>
+                <p className="muted-note">
+                  {isCompact
+                    ? '8 MCQ · 6 MSQ · 10 NAT sampled across the set'
+                    : '30 MCQ · 10 MSQ · 20 NAT sampled across the set'}
+                </p>
               </div>
-              <span className="tag tag-format tag-mcq">60 Qs</span>
+              <span className="tag tag-format tag-mcq">{isCompact ? '24 Qs' : '60 Qs'}</span>
             </div>
             <div className="mock-sprint-controls">
               <div className="mock-pace-row">
                 <button
                   type="button"
-                  className={`mock-pace-btn ${full60Min === 120 ? 'mock-pace-active' : ''}`}
-                  onClick={() => setFull60Min(120)}
+                  className={`mock-pace-btn ${full60Min === (isCompact ? 45 : 120) ? 'mock-pace-active' : ''}`}
+                  onClick={() => setFull60Min(isCompact ? 45 : 120)}
                 >
-                  120 min
+                  {isCompact ? '45 min' : '120 min'}
                 </button>
                 <button
                   type="button"
-                  className={`mock-pace-btn ${full60Min === 180 ? 'mock-pace-active' : ''}`}
-                  onClick={() => setFull60Min(180)}
+                  className={`mock-pace-btn ${full60Min === (isCompact ? 60 : 180) ? 'mock-pace-active' : ''}`}
+                  onClick={() => setFull60Min(isCompact ? 60 : 180)}
                 >
-                  180 min
+                  {isCompact ? '60 min' : '180 min'}
                 </button>
                 <label className="mock-custom-min">
                   <span>Min</span>
@@ -299,13 +304,13 @@ export const TimedMockView: React.FC<TimedMockViewProps> = ({
                 className="btn btn-secondary btn-sm"
                 onClick={() =>
                   onStart('FULL_60', {
-                    durationMin: clampSprintDuration(full60Min, 120),
+                    durationMin: clampSprintDuration(full60Min, isCompact ? 45 : 120),
                     negativeMarking,
                   })
                 }
               >
                 <Clock size={14} aria-hidden="true" />
-                Start 60-Q Paper
+                {isCompact ? 'Start 24-Q Sprint' : 'Start 60-Q Paper'}
               </button>
             </div>
           </article>
@@ -313,26 +318,30 @@ export const TimedMockView: React.FC<TimedMockViewProps> = ({
           <article className="mock-sprint-card">
             <div className="mock-sprint-head">
               <div>
-                <h4>Quick Mixed Drill (30 Qs)</h4>
-                <p className="muted-note">12 MCQ · 8 MSQ · 10 NAT for a 1-hour session</p>
+                <h4>{isCompact ? 'Quick Mixed Drill (16 Qs)' : 'Quick Mixed Drill (30 Qs)'}</h4>
+                <p className="muted-note">
+                  {isCompact
+                    ? '5 MCQ · 5 MSQ · 6 NAT for a 30-min session'
+                    : '12 MCQ · 8 MSQ · 10 NAT for a 1-hour session'}
+                </p>
               </div>
-              <span className="tag tag-format tag-msq">30 Qs</span>
+              <span className="tag tag-format tag-msq">{isCompact ? '16 Qs' : '30 Qs'}</span>
             </div>
             <div className="mock-sprint-controls">
               <div className="mock-pace-row">
                 <button
                   type="button"
-                  className={`mock-pace-btn ${quick30Min === 45 ? 'mock-pace-active' : ''}`}
-                  onClick={() => setQuick30Min(45)}
+                  className={`mock-pace-btn ${quick30Min === (isCompact ? 25 : 45) ? 'mock-pace-active' : ''}`}
+                  onClick={() => setQuick30Min(isCompact ? 25 : 45)}
                 >
-                  45 min
+                  {isCompact ? '25 min' : '45 min'}
                 </button>
                 <button
                   type="button"
-                  className={`mock-pace-btn ${quick30Min === 60 ? 'mock-pace-active' : ''}`}
-                  onClick={() => setQuick30Min(60)}
+                  className={`mock-pace-btn ${quick30Min === (isCompact ? 30 : 60) ? 'mock-pace-active' : ''}`}
+                  onClick={() => setQuick30Min(isCompact ? 30 : 60)}
                 >
-                  60 min
+                  {isCompact ? '30 min' : '60 min'}
                 </button>
                 <label className="mock-custom-min">
                   <span>Min</span>
@@ -350,7 +359,7 @@ export const TimedMockView: React.FC<TimedMockViewProps> = ({
                 className="btn btn-secondary btn-sm"
                 onClick={() =>
                   onStart('QUICK_30', {
-                    durationMin: clampSprintDuration(quick30Min, 60),
+                    durationMin: clampSprintDuration(quick30Min, isCompact ? 30 : 60),
                     negativeMarking,
                   })
                 }

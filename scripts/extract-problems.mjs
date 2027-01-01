@@ -169,8 +169,8 @@ while ((qm = qHeaderRe.exec(step2)) !== null) {
     isHybridTwist: Boolean(qm[6]),
   });
 }
-if (qStarts.length !== 96) {
-  throw new Error(`Expected 96 questions in Step 2, got ${qStarts.length}`);
+if (qStarts.length !== 48) {
+  throw new Error(`Expected 48 questions in Step 2, got ${qStarts.length}`);
 }
 
 const rawQuestions = new Map();
@@ -234,8 +234,8 @@ while ((tk = tableEntryRe.exec(keySection)) !== null) {
     extra,
   });
 }
-if (tableKeyMap.size !== 96) {
-  throw new Error(`Expected 96 entries in Step 3.1 compact key, got ${tableKeyMap.size}`);
+if (tableKeyMap.size !== 48) {
+  throw new Error(`Expected 48 entries in Step 3.1 compact key, got ${tableKeyMap.size}`);
 }
 
 // 5. Parse Step 3.2 Fast Exam-Hall Micro-Solutions
@@ -255,8 +255,8 @@ while ((sm = solHeaderRe.exec(solSection)) !== null) {
     firstLineText: sm[5].trim(),
   });
 }
-if (sStarts.length !== 96) {
-  throw new Error(`Expected 96 micro-solutions in Step 3.2, got ${sStarts.length}`);
+if (sStarts.length !== 48) {
+  throw new Error(`Expected 48 micro-solutions in Step 3.2, got ${sStarts.length}`);
 }
 
 const unitId = 'testing-of-hypotheses-2027';
@@ -364,7 +364,7 @@ const dataset = {
   exam: 'IIT JAM MS 2027',
   syllabusSections: 'Section 10',
   description:
-    '96 strictly JAM MS 2027-aligned PYQ-style problems synthesized from official syllabus Section 10, personal v2 short notes, 2005–2025 PYQs, and practice logs.',
+    '48 high-yield, strictly JAM MS 2027-aligned PYQ-style problems covering 100% of patterns P01–P18 (Section 10, personal v2 short notes, 2005–2025 PYQs, and practice logs).',
   sourceFile: 'Testing_of_Hypotheses_JAM_MS_2027_Problem_Set.md',
   modules,
   patterns,
